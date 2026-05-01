@@ -1,0 +1,1933 @@
+Guidelines and Introduction
+About this guide.
+Lets get the hard part out of the way first. This guide is for Kingdom come deliverance and is specifically geared towards helping people clear Hardcore mode (for a merciful/virgin run) with all 9 negative "perks".
+
+The guide is built in a step by step basis providing in depth planning and guidance in extreme detail to help players quickly get through the main story from Unexpected Visit to Epilogue.
+
+This guide will not explain gameplay mechanics except those unique to Hardcore mode and will not give directions as it assumes you already beat them game on Normal at least once.
+
+This guide will not help with other DLC except for Tournament and will mainly only mention it in passing. Also any side quests not required or not directly useful for the main story will be ignored, but this doesn't mean you can't do them just that this guide will not mention them.
+
+Walkthrough
+Walkthrough
+Skaltiz (Getting started and a LOT of Prep)
+Differences from normal mode
+First things first lets go over the non negative perk related differences in Hardcore mode.
+
+The chests of the non DLC Treasure maps will be missing the high end gear like St. George's sword or Augsburg plate chausses. You will still have access to the remaining contents of the chests though.
+Auto-saves from quests are disabled; saving only occurs if you drink Saviour Schnapps, sleep, or go to a Bathhouse to heal.
+Combat is much deadlier for both you and enemies.
+Health potions take much more time to take effect.
+Items purchased from vendors are much more expensive.
+Repair kits and repairing at vendors will cost significantly more.
+Eating from communal pots of food only provides 5 Nourishment.
+You cannot fast travel.
+You cannot see where you are from the world map, you must deduce your location from what you see around you.
+The top bar loses its compass indicators, though the background texture is unique to each cardinal direction which allows for navigation with enough practice.
+Points of interest such as vendors or quest markers will only appear once you get close enough.
+Some perks now have different functionalities:
+Thickblooded: Reduces the chance of bleeding from a foe's strike as opposed to bleeding slower.
+Revenant: Health regenerates faster only when you sleep as opposed to health regenerates gradually at any given time.
+The bar in the bottom screen is removed, as such, you can never tell how high or how low are the following:
+HP (Can still be seen in the Inventory tab)
+Stamina
+Enemy HP
+Horse Stamina
+When engaging in combat, the combat "star" that displays where your attacks are directed will never be visible, therefore you must be able to tell according to visual queues of your arms when holding weapons.
+Additionally, the green shield for Perfect Blocks are no longer shown during combat.
+Negative perks
+These are the 9 handicaps you place on yourself to make the game much harder than necessary or if you want Tis but a scratch trophy/achievement which is what most people who do this want.
+
+Nightmares- After awakening from sleep, all stats are debuffed for a short while.
+More annoying than bad. It can prove inconvenient for timing in certain quests, or for reliably meeting weapon requirements in the early game.
+The debuff lasts about 2 hours in-game, so consider this when planning Henry's sleep schedule.
+Claustrophobia- Wearing a face-plated helmet makes your attacks much weaker due to anxiety.
+Will make combat somewhat harder and put you at a minor disadvantage.
+On the flipside, enemies usually do not stab at the face and open helmets do not obstruct your vision. This perk therefore may not prove too harmful unless dealing with archers.
+Haemophilia- You bleed out faster and it is much harder to staunch the wounds you take.
+At the beginning of the game this will make you very vulnerable. However, it largely becomes a nonissue once the player obtains some decent armor, much like without the perk.
+Numbskull- All experience gained is lowered.
+A perk that can be taken by those who thought leveling up was too fast in the normal progression of the game. However, it can make passing stat checks more difficult without careful planning of sidequests.
+Consumption- Stamina regenerates slowly.
+Will make combat somewhat harder, but stops being very noticeable once the player's Vitality is a decent level.
+Shakes- Archery, Lockpicking and Pickpocketing are much harder to succeed or use.
+Easily the one perk that makes Hardcore, even more "hardcore". Consider being more liberal with saving before risky activities.
+Tapeworm- Nourishment goes down much faster.
+At the beginning it is rather detrimental, but having Nourishment going down faster means that you will be able to down more potions. It is however, very problematic for the perk Balanced Diet, especially if you go to sleep without eating.
+Somnambulant- sleeping has a set chance of causing you to awake in a completely different place.
+This is a wildcard type of perk, as it can go either way. You may spawn in the middle of the woods while you were sleeping in your bed, or the opposite may happen. The chance however doesn't seem too high.
+The perk ignores if your exit doors are closed or even locked. While normally of no consequence, this can have amusing (or dire) implications for A Needle in a Haystack.
+Brittle Bones- falls cause greater injury.
+This one is more annoying than bad and will make it so you can't save time jumping down ladders without severe damage.
+The effect is largely negated by Featherweight, though the player should still be wary of large jumps while on horseback.
+Now without further ado let's dive right in.
+
+Unexpected Visit, Skalitz and LOTS of grinding
+Once you are ready start your new game and the nightmare can begin.
+
+Oops you died!, OH NO AGAIN????? Maybe even a third time *gasp*.
+
+All joking aside this is an amusing gimmick just before you embark on your quest, mind you the chance menu death becomes less likely every consecutive time.
+
+We will be doing a 9 perk, virgin, merciful run of the game (you can still read this guide if you aren't doing any one of those and take account the differences regardless.
+
+Building starting stats
+While talking to your mother, choose the options which raise Speech, make sure to use up all your Speech choices with your mother (and anyone you talk to period.
+
+Your speech stat is a major resource and one which will enable you to clear a merciful run most times.
+
+Now eat something ASAP, the tapeworm will make staying full for longer harder so you have to feed it constantly. Always have food on ya.
+
+As mentioned above you cannot save without saviour schnapps or sleeping. And right now you can't even do that since you're broke and all.
+
+There is however a very good way around this. The Save and Exit mechanic still works and you can reuse that save whenever you die or quit and reenter the game.
+
+Do it before you take on any Risky activity and you should have a safety net assuming you do not have the means to save yet.
+
+That being said there are 3 Saviour Schnapps in the chest in your house where you started so go get those though save them for when you need many save points.
+
+Getting Money, Armor, Clothes, Weapons and Skill for later
+We're going to completely use everything Skaltiz has to offer us before it's inevitable fate.
+
+Some basic tips, don't use your new stat point in main level yet and always run when you can to raise the Vitality stat.
+
+Because this is a merciful, run however this doesn't include murder, so at most we will knock people out and take their stuff. You will take a rep hit but what do we care about that.
+
+Walk past the smithy where you're father, Martin is. You will see a village removing hay from a wagon, sneack up behind him and knock him out, be sure he doesn't seen you otherwise when he wakes up, he'll report you and you aren't as well spoken enough to avoid it yet.
+
+In any case from him equip Brown Tunic, Grey Hood and Working Boots. This is better and less conspicious than what you were wearing before.
+
+Plus you now have money about 13.4 Grochen. Go down to town and to the Bailiff building and sell the stolen clothes, you will unfortunately have to give a large discount on your items to sell them but thats fine, it would be waste inventory space otherwise.
+
+You should leave with about 23 Grochen total ideally.
+
+Go speak to Combat master Vranyek, do the combat training and you will get your first feel for Hardcore combat, training wheels obviously.
+
+In this merciful run we will avoid bladed combat outside tournaments (and those only for those who are good at this stuff to begin with) as it is far too easy to accidentally kill enemies with it.
+
+After that and maybe sometime go back to the farmer you knocked out. Now this may be random but when you see him he may have all his stuff back, including his money. Knock him out again for another 13 Grochen and take his clothes to sell again.
+
+Be careful though knocking out the same person too many times the same day may kill them. So if you see him get up but stand in place or hold his stomach in pain leave the poor man alone.
+
+You can do this multiple times for extra coin here and there, hell just do it to raise your Stealth. But now we need to get started on the real stuff. If we're going to rob Skatliz, we need to pick locks, which was hard enough in the early game in normal but now you have the shakes.
+
+Go to the tavern to begin the Throwing dung quest line. Agree to it.
+
+Go back to your father and take his quests, (Choose the speech check here for more exp), and then go down to where Kunesh is.
+
+Great thing about Kunesh, you can beat him, rob him as much as you want and nobody will ever stop you. That doesn't mean we are just gonna beat him up from the get go though.
+
+Speak to him and ask him to pay for the tools, he will yell, do the Speech check for exp and then go inside his house to find a chest.
+
+Now go to Frtiz near the house which you will throw crap at and he will give you 4 lockpicks.
+
+THESE SHOULD NEVER BE LOST, THEY ARE YOUR LIFE LINE. There is no other way to get lock picks in this town so Save/exit before lockpicking or use Saviour schnapps but always save before using until you reach level 3 in the skill.
+
+Now there are no Very Easy locks in Skalitz hence why this method is so difficult for new players even on Normal.
+
+There is however a way around it with careful prep and PRACTICE. Go behind the same house the door in back is open and you can enter, there is an Easy Chest and an Easy door you can open.
+
+SAVE.
+
+Now for the trick to doing these or really any lock. Start with the chest, the door is too difficult right now.
+When you begin lockpicking make sure the Sweet spot is RIGHT NEXT TO THE CENTER, this will make picking locks miles easier than if it were farther, (Also be sure to check your controller doesn't have any issues with the sticks as that may get in the way.)
+
+Players who got used to this in Normal shouldn't have too much trouble but for others this is a good way to make your life easier until you have a higher Lockpicking rank.
+
+The chest has 11.9 Groschen, so you should have maybe around 60 or around that by now.
+
+Go back to Kunesh's place to open his chest. Frankly we don't care about his unpaid dues because we have more money then he can pay use with everything he owns, but the exp from lock picking is valuable.
+
+Then go outside and start punching Kunesh, you may get injured but just use this chance to get used to Hardcore Fist fighting which we will need as it is a safer way to deal with enemies in some situations without killing them.
+
+Just keep mashing R1 in range is usually the best tactic aside from careful movement planning and Kunesh is still one of the "harder" fist fight compared to later enemies.
+
+Now as for being injured one great thing about Skalitz, your mom can make the pain go away, literally.
+
+You can go back and punch him whenever you want though he may instantly go down due to his low HP. Do not loot the axe he was using as this will cause him to start moving around town.
+
+With any luck this altercation will increase your Strength to level 2 along with your main level (keep punching him till it does). Don't use that stat point though these perks aren't worth it right now.
+
+Now go to the Trader selling Cabbges at his stall (the one with a yellow hat), go down the street behind him through a gate with a lot of chickens.
+
+Enter the house to your left and close the door behind you. This house will be empty throughout because it's a shopkeeper house. There is another Easy door and Easy chest in the main "living room".
+
+Save/Exit and open the chest for 11.2 Groschen and the door to enter the storage room.
+
+The storage room has the a Very Hard chest.
+
+Now an important fact about shopkeepers almost ALL of them have chests where they keep their money and the items they sell, there are rare exceptions or at least exceptions whom I was never able to find their chests anywhere nearby.
+
+The point here being you can manipulate their entire shops if you gain access to those chests. Firstly you can steal ALL of their stock without paying a single thing HOWEVER, a better method is to buy it from them normally and then steal the money back from the Very hard chest as this will avoid the Stolen item marker AND money can't be marked as stolen.
+
+Do note that some shop keepers keep their money and shop goods in different chests.
+
+There is also a way to exploit Reputation with shop keepers this way, you can buy their goods and get your money back then put the goods back in the chest to buy them again. Or a better method is to place your own EXPENSIVE stuff in the chest buy it and haggle the price and pay them a generous tip before going to reclaim the money and repeating the process.
+
+In short, if you find and open the Very hard chest of shop keepers, they are putty in your hands.
+
+Also, if you take something from their stock, i.e buy them or steal them in a few days it will restock no matter WHAT it is unless its a quest item obviously. This is a good way to turn these shops into money farms. This doesn't count for Skalitz as only 1 day occurs here.
+
+In any case rob the shelves and baskets, you will find food and some skins you can sell as well as a bludgeon. Take the Bludgeon and use it on the chicken, this won't give you any exp but you can sell the chicken or cook them to eat.
+
+Keep popping back in to that first NPC you knocked out to keep knocking them out for the free Stealth exp.
+
+After those last 2 lock picks you should be now at level 1 in the skill. Go back to the crap throwing house and try the easy door, then go inside to find another easy chest. Mostly clothes in here.
+
+Rob the rest of the shelves as well, you will find food and alcohol.
+
+Put on the Patched Hose as its better and replace your Working boots as the ones you're wearing are likely a bit worn. The Patched hose you get from Kunesh when you "dress him down" is better though.
+
+If you are over the weight you can carry go and sell some of the stolen goods, especially women's clothing and skins. Keep in mind the shopkeeper won't have much coin left after, so don't bother stealing things you are just going hoard and not use.
+
+Be sure to keep the upper body clothing you got though as it may be good armor later even if it's not good for stealth.
+
+Go put the alcohol and any extra stuff you have back in the chest at home because lets be frank, alcohol won't do you much good.......yet.
+
+Anyway go to the tavern, go into the storage room in the back to find an easy chest and door, be sure NOBODY sees you enter. Then close the door and get to picking the chest. This will have 6.2 G.
+
+Depending on whether you have stolen and sold enough you should be around 130 to 140 ish Groschen by now.
+
+Next the door, which takes you into the food storage room. Loot some food you may want otherwise leave it and come back when low on food or hungry. There are 2 more chests here, BE VERY CAREFUL the BAILIFF IS OUTSIDE AND HE CAN SEE YOU IF YOU WALK OR ARE UNLUCKY. Save before you attempt anything in the tavern, especially if you mess up on lock picking people will hear it here.
+
+This easy chest contains SOME of the taverns shop items including a book called Tavern Life. Reading is an important skill for some late game quests though you can't read anything right now due to being completely illiterate.
+
+Take the book, bandages and Saviour Schnapps, then leave the storage area and go up stairs to the second floor and into the room here.
+
+There are 2 more easy chests. By now you should be level 2. Between these 2 chests are 20 Groschen.
+
+Now leave the tavern. Go to Henry's house, store away anything that you don't need immediately in the chest and then go into the store room to find an Easy chest.
+
+Inside is another book you can't read and a Beta die. You can use this later.
+
+Next its time for some more risky crime, go west from Kunesh's place (use the map and the marker above his house), hide behind some nearby trees. There are 2 male and a female villagers ploughing the fields nearby and a guard, guarding the gate near Kunesh's house.
+
+Save and it's time to begin.
+
+Be sure to time this so the villagers aren't facing each other, knock out the one closest to the guard, then the woman and then the 2nd man farthest from the guard. Loot all of them immediately. Then before any of them wake up sneak up on the guard (MAKE SURE HE ABSOLUTELY DIDN'T SEE YOU CREEP UP BEHIND), and knock him out, if you failed to go unnoticed he will attack you and you need to reload.
+
+Loot the guard.
+
+And voila you now have A FULL SET OF ARMOR and a bunch of other things you looted from 3 villagers.
+
+If you did all this correctly and depending on how many times you knocked out Kunesh you should reach Stealth level 3 (Lock picking also counts for stealth exp btw).
+
+There are no perks worth getting yet though.
+
+Return to Henry's home. Now that we have armor we can prepare our main two "sets".
+
+The first set is a stealth set, in general terms it is the set with the least Visibility, Conspiciousness and Noise.
+
+The 2nd set is armor/charisma set, basically a way to boost charisma for skill checks or to not instantly die to enemy weapons VERY IMPORTANT.
+
+Put away the swords you got though, their pretty pointless to you right now. Put away daggers and axes as well, keep the bow and arrows.
+
+Now technically speaking the Bow is your best friend but you probably can't use it at all right now. The Bow requires either 4 or 3 strength (or more worst case and 2 Agility, without those stats it's going to be a very useless bow.
+
+If the bow requires more than 3 strength I suggest reloading the save and stealing everything again, I know its a bit of a pain but it's necessary unless your willing to do a longer grind later.
+
+Put on the yellow shirt and padded Coif. What you wear now is your best stealth set until you find better stuff later. Be sure it's clean though otherwise there will be decreases to the stats.
+
+Ware and tear may affect them as well if they get too high.
+
+The armor the guard is wearing much like his bow is random because of the shift assignments, either way though, here is what i equipped.
+
+Aketon Short (got it from the guard), Two piece kettle hat (also guard), Riveted gloves (guard), Red outer jacker and red cotehardie from Deutsch's house clothing chest.
+
+These is moderately good armor but not perfect. But we can improve it later.
+
+Put away any other clothes or sell them unless the trader is out of money.
+
+It is also best not to wear armor in town as it's noisy.
+
+Btw you can knock out the same now armorless guard again because his weapons respawn when he gets up but again beware accidentally killing them after too many attempts.
+
+Now go back to the town square and go all the way to just before the gate and turn into th left alley there are 2 houses across from each other and we want to go inside the right hand one, its got an Easy lock on it.
+
+Beware a villager with a farmer's hat may pass by if he does, hide and knock him out and take his stuff before breaking into the house, you may want to hide the body just in case.
+
+In any case be very careful. Inside the house are 2 easy locked doors. Open the one into the living area, and open another easy chest with some money in it.
+
+Then go and open the store house, inside is a Hard chest, but you can open it at your level. This is a store keeper's chest.
+
+Don't take too long as the home owner can return (if they weren't already inside), try and knock them out before they see you or hide and sneak so they don't.
+
+Save and try to open the hard chest. Once you do you will see it's the weapon shop keeper's chest, steal everything.
+
+Leave the house (knock out and loot any villagers wandering in this alley as long as there are no witnesses the person included).
+
+Then go to the house across, make sure it's locked and unlock. Go into the living room, unlock the chest for some money. Then go unlock the store house.
+
+By now you should have reached lock picking level 3. Unlock the Lasting lockpicks perk so your picks dont break.
+
+Now leave there isn't anything worth it in that room.
+
+Before anything else use the Armorer and Tailor kits you just stole on your equipment you should be able to restore most to 100. This should raise maintenance level to 3. And this will allow you to earn the seven mile boots perk to reduce stamina consumption when running.
+
+You will also now have the Charcoal for the main quest. Anyway go back home and store away the extra kits and weapons.
+
+Punch Kunesh for the tiny exp he may give before he passes out.
+
+Now there is a non zero chance that someone you knock out will magically remember your crime even though you weren't seen or they didn't immedately react before this is somewhat inconsistent but if it does happen you have some options. Pay off the guard with your money which you have plenty of, avoid guards like the plague which may be difficult but not impossible or use a skill check to get them to leave you be.
+
+One more option is to just pay them off and knock them out later to take the money back. But beware that if your crime is high enough for jail you are kinda screwed if you are caught. In which case your only option is to reload an old save or never get caught.
+
+Also taking all their armor isn't an option as eventually they will regain their equipment and even replace some of it entirely. When this happens is inconsistent.
+
+Go back to the Baliff building and use the stairs outside to go up and open the Hard lock (be sure nobody is below the stair case or too close by). Go inside and close the door and open the easy chest for some money.
+
+The other 2 chests can't be opened yet, the door neither. If you can find an open saving and knock out another guard for more armor. Remember to repair anything you steal as well.
+
+Return to the yellow hat trader and go behind him down the alley to the house you opened before, now you should be able to open the hard chest in the storage room.
+
+Open in and collect the money and the Tailor kits.
+
+Anyway go back to the 3 stooges, go to the house behind them, enter quietly and knock out the man living there, be very careful that a woman in a blue dress who may be nearby doesn't come in when you do. Quickly loot the man and open the easy chest for money and leave.
+
+The reason we needed to loot this man is for his shoes, his SILENT shoes. Remember to repair them after you get them.
+
+Now we need to wrap up our stealing spree, you can steal the items on their stalls but you will get caught so you need to buy them legitimately and then take the money back this is risky with the Tools trader as his wife guards the house, but the Tailor is much easier.
+
+Across from the tools trader's house on the other side of the town square go into this alley and make sure the NPC Beram or his wife don't see you. In the barn in the back you will find another Easy chest to open.
+
+But this should get stealth up to level 5 (if not go knock out Kunesh a few times). Use 1 perk point on Crouching Chameleon but don't get anything else. Normally I would say get stealth kill but that would be for a normal run and not a merciful run.
+
+Now break into Beram's house, if he is outside try and sneak up on him otherwise lock pick the door and knock him out before he sees you. Then open all the Easy doors and a chest with money.
+
+By now lock picking should be up to 4.
+
+As an added tip for later just in case. If you ever end up running out of things to open, wait for someone to leave their house, open them up with lock picking and wait for them to come back in they will lock any door they go through.
+
+Then go to the house across from Beram's knock out Jane if she is inside and loot the chest and open the Easy doors.
+
+Return to the Baliff building and go to side door under the stairs make sure no one is around and unlock the Hard door.
+
+Go inside and sneak up stairs (be sure the shop keeper doesn't see you).
+
+Open the Hard chest up here to get the stock of Yellow hat stall shop keeper in the square.
+
+From here loot Money, Marigold Decotions, Kits and Saviour Schnapps. You ABSOLUTELY need to get the Quilted Brown jacket though.
+
+Turn around and rob the bags opposite the Hard chest to find 2 Artemisia potions.
+
+Now open the easy chest near the stairs for money, open the door to go back to the room where the balcony is, close the door outside if it's open and then open the Hard chest (the very hard one isn't gonna open yet).
+
+Go back down stairs and make sure no one sees you close the door to the main shop, then unlock the Hard door near the stairs.
+
+Go into the storage room and open 2 Easy chests, these contain all the stolen goods you have sold and just the general stock of the Baliff building store.
+
+Equip the Quilted Brown jacket.
+
+When equipping it with Padded coif (black) from any guard, patched hose from Kunesh, Grey hood from that first farmer and Silent Shoes from the old man earlier, your stats SHOULD be: 31, 33 and 3 in that order from top to bottom.
+
+If there is a difference go clean and repair the gear as needed.
+
+At this point I'm sure you're hoping we're nearly done, sadly no there is still much to be done.
+
+For starters we still need to raise the Lockpicking stat till it can open very hard locks.
+
+Go to the Grocer's stall and go right when facing her and enter the first alley her house is on the left, Zbyshek also lives here so wait till he leaves, you cannot knock him out yet though. When he leaves unlock the front door and then 2 more easy doors inside, 1 easy chest with money and a Hard chest with the Grocer's store items, take just the money after opening it.
+
+By now lock picking should reach 5.
+
+Now go back to Baliff building and check the upstairs door on the balcony, if locked unlock it then go to the storage room on the first floor and open the chests which are locked again. Keep coming back every few minutes or so to check if they are locked again.
+
+This will be your main method of leveling until you reach level 6, finding doors and chests which for whatever reason have relocked.
+
+If you find any openings with guards or town folk who you haven't looted yet take it and see if you can find better clothing or armor. Especially with guards you will need to try different guards to find the best armor.
+
+Trust me when I say that while this armor isn't going to carry you throughout the game it will make your life during the early stages much easier and even if you never upgrade your still better off.
+
+If you get Maintenance to level 6 in the process of repairing armor or clothing be sure to get Saville Row perk.
+
+Now here is a risky tactic, save your game.
+
+Punch the guard near Deutsch's house and then after you pay him go hide just far enough from him and as he turns sneak up and knock him out for his stuff.
+
+Then do it again with the guard in the middle of town but instead run from him and wait for the Bailiff to show up Surrender TO HIM then do the same to take all his clothes and weapons.
+
+Be careful though, any bad misstep and you can end up dead. Also the cost you have to pay every time goes up to 200 so by now you probably should have more, I myself am sitting on around 500. If they have a polearm be very careful as those are instant death if you are lightly armored.
+
+Also be sure no one ever see's you knock someone out otherwise the punishment is jail and its harder to get out of and not really doable in hard core and getting jailed in skalitz is a game over.
+
+There are 5 guards, 1 at each of the 3 gates, 1 wandering in the square and the catchpole, lastly there is the bailiff.
+
+When you have stripped all of the guards (including the catchpole outside the bailiff building), attack the shop guard outside the baliff building and you can run and lure him near Kunesh's place for a fist brawl, as long as you don't draw a weapon neither will he. Keep fighting him with your fists even after you get knocked out, keep doing it to raise your strength to 3 and Agility to 2.
+
+Once he's down or once you are satisfied and sneak up after he knocks you out to knock him out loot his money and go to your mother to heal.
+
+Return to the house and lets go over the best equipment sets for Skalitz. Since this is hardcore and we can't loot Cumans safely and can't kill them anyway we need to get the best armor we can here along with anything else.
+
+Firstly I'll list the light stealth gear:
+
+Padded coif gotten from a guard, there are many of these but the one we want is black and covers the head entirely except the face.
+Light tarred Jacket from the catchpole
+Hunter's gloves from the catchpole
+Tight black hose from Bailiff
+Silent shoes which i mentioned before you can get from the old man though the shop guard also has it.
+With all these properly repaired and cleaned the stats come to Vis: 19, Consp: 20 and Noise: 0.
+
+And now we made the heavy armor set. You will get a bonus to your Charisma with the right maintenance perks mentioned before so be sure to learn it and repair any armor you wear.
+
+Composite Gauntlets from a guard (i think 2 of them have this)
+Decorated arming doublet from Bailiff
+Decorated Bavarian hauberk from one specific guard (location may vary)
+Decorated Riding boots from Bailiff
+Kettle hat decorated from a specific guard
+Mail chauses from a specific guard
+Noble's mail coif from a specific guard
+Same black padded coif as in the stealth set
+Short Brigadine chauses from a guard
+Tight black hose from bailiff
+Now the last 2 are different depending on situation, if you want heavy armor for a fight or dangerous situation Red Outer jacket from bailiff is ideal but if you want charisma you need Red noble's hood. Plate couters (the kind shaped like brackets) are good for armor but bad for charisma.
+
+Let's also include a 3rd extra set, this one requires you to check the Charisma of the equipment and equip only those with the higher values or 0 to ensure that the average is not brought down.
+
+Also remember that weapons and shields also have Charisma values, except for bows, that being said higher charisma sometimes requires less armor.
+
+If you want to take this charisma for a test drive then go commit some crimes, but remember that any crimes punishable by jail are basically impossible to talk your way out of. Crimes you can get away with are usually thieving, trespassing etc. But also if you build up TOO big a rap sheet you could be jailed regardless even if you weren't caught for some crimes.
+
+For example you knock out or kill someone and then get caught on a different offense, you will be treated as if you were caught for all of them.
+
+Go back to the bailiff building (and after checking and unlocking any locks go inside the building from the back and knock out the shop keeper, now that the guard is gone, then open the 2 easy chests in the main shop, loot the shelves which have potions and kits and leave, before anyone comes in.
+
+Now get back to focus on lock pick grinding, you can shut some doors from one direction and wait for them to lock or just wait for the easy chests in the bailiff building's storage room to relock, and then open them again.
+
+When you finally get to lock picking level 6, you need to unlock the Luck of the Drunk perk, this will allow you to unlock higher ranked chests when drunk, even just slightly drunk is enough to trigger it and the degree of drunkness is irrelevent.
+
+Go up to the 2nd floor of the Bailiff building and use any alcoholic drink and then unlock the very hard chest. This chest is where the shop downstairs keeps its money and will be empty if you sold enough to them.
+
+Now go to the building across from the tavern, open the door (lock pick it, don't worry about the bailiff for some reason he doesn't notice and neither does anyone who isn't very close to the building.
+
+Go inside open both the hard doors, a hard chest in one room and an easy chest in another these both have money.
+
+Go back outside and up the stairs of this building and unlock the door here next, open the many chests and another door here, with more chests in the next room. Finally go and loot the remaining tavern chest which has the money and saviour schnapps they sell at the tavern.
+
+With this you have looted every single chest and looted all guards that matter.
+
+Next we need funds, at this point I had a bit over 900, if you find openings knock out villagers and steal their pocket money.
+
+Now more importantly we are gonna raise our stats, namely Agility, Vitality and Strength.
+
+Lucky for us using a bow does exactly that, go to the training area and start shooting the sheep. It will take some practice and aiming but you should be able to hit them after they are all gone go back home and come.
+
+When strength reaches 4 learn Clinch master and Mule I. Remember to not let people see you though. You can also go hunt the cows in the opposite grassy area.
+
+When Main level reaches 4, leave it alone again. If you repair shoes or anything else damaged (due to guard altercations or overuse of weapon etc Maintenance will go up and when it reaches 9 you should get the Stuffing Perk.
+
+When Vitality reaches 6 unlock Human dustbin and Thickblooded.
+
+In between all of the sheep killing keep lock picking and a knocking out anyone you safely can, this will increase Stealth to 8, use the 2 stat points saved to unlock Slim fit and Ordinary Mug.
+
+When Agility reaches 4 unlock Featherweight (very useful for hardcore).
+
+Save the Strength skill point at level 6. When it reaches 8 get Headcracker and Mule II.
+
+When main level reaches 6 use 2 of 3 skill points on Insomniac and Burgher.
+
+You will be continuing Sheep killing for a long while so we are going to add an extra activity to increase a different stat while you wait for the sheep to respawn which while not taking requires moving around. This time we will build on the herbalism skill.
+
+Go to grassy areas or paths connection to them and pick specific weeds or flowers. The most common is Nettle. At first you will only be able to pick up one at a time but as you level the skill you will pick up more at once.
+
+You will eventually need these herbs for certain goals in the main story and for brewing potions to help in the general gameplay.
+
+Nettle look like dark green weeds sticking out of the ground they can be found almost everywhere and are really common even in towns.
+
+Sage are easy to spot because of the purple flowers, like all flowers they are found mainly in grassy areas. Chamomile are white flowers with yellow centers, easy enough to spot, Dandelions are yellow puff balls a bit hard to see in tall grass due to being close to the ground.
+
+Valerian has white cross shaped flowers but to pick them aim at the roots not the flower. Marigold are easy to spot orange flowers, Thistles are long stemmed with pink petals.
+
+St. John's Wart are yellow flowers (different shaped from dandelions). Mint is very hard to spot and are found in grassy areas they can be found in Skalitz near the bushes where the sheep are, they are very small green stem grass very short hard to see.
+
+Level Herbalism up to level 10 and get the flower power and leg day perks.
+
+Another way to gain stats at a good pace and faster than hunting sheep and cows is to go to the guard outside the gate near Deutsch's house and punch him to begin a fist fight, make sure to move the fight somewhere no one else will notice and just keep fighting, do this with armor on and both of you will be in a dead lock fist fight with neither REALLY taking much damage at all.
+
+When you are satisfied just surrender and knock him out after to get money or any loot like more arrows. In general while sheep hunting if you lose too many arrows just loot another guard, but be sure to keep picking up those you use to keep them lasting.
+
+You can use all of the methods outlined to raise your core physical stats as high as you want.
+
+The minimum is for Strength to reach 8 so you can Headcracker and Mule II, Vitality at least should be 9 for Blood rush, Agility at this stage doesn't NEED to be higher than 4 but it will be much easier to use a bow which is going to be a major tool at a certain point so it would help to raise it as high as you can.
+
+Speech will suffer a lot due to there being less EXP for it, but it can still be raised doing speech checks and talking in as many conversations as possible, just not doable in Scalitz compared to other places.
+
+When your Main level reaches 9 it's a good time to stop as it will take too long to raise it this way further and you will find better means later.
+
+Save the 2 Main level skill points as we will use them later. Regarding hunting level, honestly as we will ignore most main quests it's not necessary to even use it.
+
+That being said if you do side quests on your own then the best choices are Butcher and Tanner at level 5, Wild at Heart at 8 and Forester at 10, in fact Forester is very good throughout so it may be worth grinding specifically for it albi not really worth it with sheep right now.
+
+When you're satisfied with your stats, put away all herbs in the chest at home, (leave 30 in your inventory to ensure flower power is active), then steal or buy 10 Charcoal (at this point I had 1.1k Groschen), then go to Bianca in the tavern to get the pitcher of ale, you will get 5 more savior schnapps, be sure to use all dialogue options to increase Speech.
+
+Next before heading back to Martin, go meet up with the 3 idiots, speak to them and then speak to the Deautsch's wife.
+
+You can knock her out before she reaches the tavern to loot her and then carry her there to trigger the scene. After that you just need to beat up 3 guys as much as possible then outrun the catchpole, or dont and just mention what Deutsch said at the tavern and your free. Go meet with the 3 stooges then wait a while and they will leave the area.
+
+Now that these events are done Zbyshek is no longer immortal nor are Hans and the other villager you fought. You can also find Deutsch in his house and can knock him out for his clothes and money. He has a gold ring on him too.
+
+Then go to the castle gate to speak with Janek, use both options and get the crossguard.
+
+Now we'll make preparations for beyond Skalitz, firstly be sure that you can carry your armor, bandages, food and a few kits and 30 herbs.
+
+Only leave excess things in the living room chest, things you won't need till later (i.e most herbs, kits, clothes etc).
+
+If you have a shield bring it and the Captain's mace just in case, we aren't gonna kill anyone but a weapon can be handy. Bring all the potions you have as well.
+
+You should have at least 3 Saviour Schnapps left (2 is fine, if only 1 then your gonna have to risk losing some data if you mess up).
+
+Now go speak to Martin and you will be told to go back and get the beet again cuz it got warm (we did this on purpose for more speech points).
+
+Return to Martin, then after scenes go get the nails and give them to Theresa, when you do Run will begin (be ready).
+
+Run! (Escape and Return to Scalitz)
+As soon as you regain control Save/Exit so you don't get sent back to your last save everytime a cuman kills you.
+
+Though it is possible to beat 1 or 2 Cumans for their gear, its very hard to not kill them or to do it before you get surrounded. Furthermore during this portion they cannot be hidden from AT ALL. You can run so you aren't in their field of vision but their all basically omnicient and can track you down, if even 1 spots you the others will too.
+
+You need to be fast, run down the hill to where Theresa is being assaulted, get on the horse with the green saddle, then shoot at them and then make a run for it while until scenes play.
+
+Btw while riding the horse be sure to transfer the green saddle to your inventory (don't worry if it's damaged you can repair it).
+
+Be sure to stay on the correct path when running or god forbid you get lost and killed because of it. Also your bleeding so your on a time limit. This is why getting Thick blooded perk was needed, drink Marigold Decotion when your far enough from enemies (repair equipment if needed we don't want it to get too damaged).
+
+As soon as the swords at the top turn grey take the potion to buy more time, you should eventually reach the next cutscene point, hopefully you will reach it with minimal equipment damage.
+
+Talmberg post escape
+That would've been a lot harder without your earlier prep and you know it. Repair your gear and speak to Robard, follow him into the kitchen eat your fill and then go to your room, equip your Charisma set while in Talmberg, do speech checks for the speech exp with the villagers, who talk to you.
+
+Then go to the bed and sleep until the scenes occur, when you regain control, tell the story and choose only speech checks no charisma or intimidation this will give plenty of free Speech exp since they can't be failed.
+
+When you are woken again, you will be called to the battlements but we are gonna ignore that for now because this is our big chance.
+
+During this segment and until you go speak to Divish at the battlements all Guards are there and not anywhere meaning its time to loot the castle.
+
+Speech should now be at 4 so learn the Lowborn perk (you negotiate much more with commoners than you do nobles and there is always a way around them anyway).
+
+Now make a save/exit and leave your room. Open the very easy locked door, quietly sneak to the easy chest and open it and then leave nothing in here of value.
+
+Leave and if you see any villagers walking about knock them out and loot them. Be sure they don't see you.
+
+Next go into the shed near the cottage and open an easy chest, here just store any extra crap that is going over the weight limit, you can store them here before you say go and sell them or whatever.
+
+There is another easy chest (with nothing of value) in the shed opposite the horses on the path going to the battlements.
+
+Now enter the kitchen area, if there is someone sleeping next to the chest knock them out first then open it (nothing inside though), then go to the kitchen and open the chest here. Enter the storage room and check the right end of the room's sacks and boxes for one containing a silver goblet you can sell off later.
+
+Take it and leave the kitchen.
+
+Go upstairs and into the room you started in Talmberg in, open the very easy cupboard for some stuff you can sell, enter the chamberlain's quarters and sneak to his bookshelves to rob them.
+
+Then go to his Hard chest, take out a Quartered Combat jacket, this is very good gear and can last you till the end game.
+
+Now go to the next room opposite this one (i.e Divish's room), open the door (hard lock) and then open the hard chest for Milanese Cuirass and Silver ring. You can also get 3 Lockpicks oddly.
+
+Check the other chest and just take all the clothing and leave.
+
+Some changes to the Armor set, Quartered combat jacket replaces Red outer jacket, and you add the Milanese cuirass.
+
+For the Charisma set, equip: Quartered combat jacket, Milanese cuirass, Brocade Pourpoint, Black Pourpoint, Decorated riding boots, gold ring, Tight black hose, padded coif and pointed green hat. This SHOULD bring it to 18 you can still equip other equipment which depending on what will be better armor wise.
+
+Now go up to the next floor. Open the chest in the hall, then go into Lady Stephanie's room and open the very hard chest and the easy chest. You can save before this since you need to be drunk anyway.
+
+From the Very hard chest take out the Nobleman's boots, these will replace the Decorated riding boots, as they have better charisma and defense.
+
+From the easy chest just take out the Green nobleman's hose, for the charisma set and Old plate pauldrons which replace Plate couters in the armor set.
+
+Now go to the next room and open both chests before moving on to the room with the alter, unlock the very hard chest, with some books.
+
+Then go to the tower, go up the ladder and open the very easy chest there is some armor here which we do not need (not even as a disguise).
+
+Go up the ladder to the top and open the easy chest here. Just take a shield and put in that chest in the storage room for later.
+
+Now go back down the tower and just before Stephanie's room and walk across the wooden balcony here into the 2nd tower, you will find a lone sleeping guard. Knock him out and loot everything. Then open the hard chest (lock pick) and then go up and do the same with the hard chest up here. There is some unneeded armor so ignore it we're doing this for exp.
+
+Repair the armor you stole from the knight. (at Maintenances level 12 learn the Well groomed perk).
+
+Aachen Brigadine chauses will replace short brigadine chauses as armor, Old plate Pauldrons will be obsolete and replaced by Riveted Pauldrons (yes I know you just got them but hey you now have a spare which you can put in a chest).
+
+Long noble Hauberk will replace the Decorated Bavarian hauberk as armor, Bell shaped Kettle hat will replace Decorated Kettle hat.
+
+Nuremberg gauntlets replace Composite gauntlets but their mostly the same but Nuremberg ones have higher charisma.
+
+You can keep the Silver spurs to help with horse riding later.
+
+Anything else is unneeded and should be stored away.
+
+Next go to the battlements, and do not approach any guards, quietly sneak into the armory before anyone sees you.
+
+Then open the very easy chest. Go down the ladder open the hard chest to get a Villager's Yew bow (as it's better than what you have now).
+Next open the very hard chest.
+
+Go back up and up the ladder, in this room the barrels have long distance arrows. Open the 2 hard chests (again nothing new or important inside).
+
+Then go down the stairs to the opposite end of the battlements. With this we are done looting. If your Stealth has reached level 10 learn the dog person perk.
+
+Now talk to every guard and choose every white dialogue choice and when ready speak to Robard.
+
+Speak to every guard again and then Robard, then just wait until a guard approaches you then wait till morning. Don't bother doing any more crime the place is crawling with guards.
+
+Also now you can learn First Aid II. Save the other point for later.
+
+Now we begin some more looting. Unlike before this one is a tad risky. You need to put out your torch and go to the battlements, knock out any guards who are alone and loot anything that you may need.
+
+Because of the risk this is optional but many of them have armor that may be better than what you have, potions or money all of which is of use and if nothing else it gives stealth exp. One guard may have Riveted Pauldrons to replace your Brigadine pauldrons (their the same but riveted pauldrons have better charisma).
+
+Then go and break into Divish's room again, this time he is asleep with his stuff in a chest, which is the only chance to steal it from him, be sure to save before taking risks, be careful sometimes robard is sitting outside.
+
+Your time is limited as when dawn break a horn will sound and every guard will rush towards the battlements.
+
+When ready put on your best Charisma set and go to the battlements for some scenes.
+
+After the scenes make an exit save so you don't lose any data or have to waste Saviour schnapps.
+
+Then speak to Robard exhaust all white text options before mentioning going to Skalitz, then when asking to go to Skalitz, know that its is basically impossible to pass the speech or intimidation checks at this point in the game and even they were high it would still fail, the only way to succeed is to use the Charisma check at 17+ Charisma with the gear we have gone our way to get you should easily have maximum 19.
+
+Now you can speak to every person and guard to increase your speech as much as you can.
+
+You can trade with Votava but he won't buy stolen goods, in addition his chest is hidden behind a bush and is inaccessible until talmberg is sieged near the end of the game this is because an annoying bush is in the way and even if can find the interaction to try and lock pick the bush wont let you move into place.
+
+Now you could buy some stuff from Votava but that's not actually necessary, in fact don't its a waste of time and money.
+
+Go to Stephanie, make sure to do the other dialogue choice before asking her help, then pass the SPEECH check for the exp and then select all options.
+
+Then put on you full armor set/Charisma set.
+
+Speak to Stephanie again and even if you aren't wearing any Talmberg specific armor she will act like you (yes I know it's stupid).
+
+Now go to the guard at the gate leading out of the castle.
+
+Grab the horse you got from Skalitz (you can steal a different horse but that counts as a crime and you will have to deal with guards.
+
+Use the speech (easily doable at 4 and 5 speech) check and leave through the gate with the horse you cannot reenter talmberg again for a while.
+
+Now we ARE NOT going straight to Skalitz, as that would be wasteful.
+
+Keep in mind that in Hardcore mode your navigation ability is greatly hampered and the risk to your greater and there's no fast travel, meaning traveling long distances to come back to Talmberg is much less worth the trouble than it used to be in normal.
+
+As such, we are gonna loot the place clean before we leave. For starters make your way to the bath house to clean your clothes (If you want the virgin achievement then don't use the you know what.) You can choose to bathe, do laundry and heal wounds which also lets you save.
+
+Basically its sleeping but no sleeping very useful for hardcore.
+
+The bathhouse also sells potions but we're not gonna buy any right now as it is it won't be worth it. You can knock the propeitress out if your careful and take back your money and some potions, but if she sees you, the second she gets up the guards will come after you.
+
+You can Charisma your way out of trespassing, lockpicking and stealing but not anything more.
+
+Then go to the house across the lake from the baths and go behind and then straight you will find a clearing with a strung up animal carcass, the chest here contains some books, a hat and slipper.
+
+Now go to the Inn, buy a room for one night and go to your bed and chest, place anything that won't immediately need or things you steal in here so they don't take up excess weight.
+
+Now there are a few easy chests in the Inn building you can open for exp (if you reach level 9 get the Silent Fiddler perk).
+
+Next go into the cellar, there are 2 very hard chests here (you will need to drink to open them), open both and take the savior schnapps and 200 groschen (the 2nd very hard chest is in the back near some barrels).
+
+Once that's done go to the Hunter's shack (Nicholas's house). Wait for his wife to leave or just sneak past her.
+
+Then enter the house, open all the chests, one of which contains several bows, arrows and more. Leave it alone for now though.
+
+Go to Nicholas and buy the Yew hunting bow and some arrows until your paying a huge amount over 1.3k and then give him a tip beyond that.
+
+Go back and place them back in the store chest in the storage room while getting the money back. Repeat the process till your reputation with him is over 40.
+
+Also in the room with the store chest is some robbable boxes with some potions.
+
+Now ask him to train your hunting skill (both beginner and level 5).
+
+Then knock him out and take your money back.
+
+Go to the Tanner and sneak into the house and open a chest for another 200 Groschen, you should be sitting on nearly 2000 now.
+
+You're basically done now, now just leave through the back of the hunter's place or go back to the inn to leave your stuff. When you get even slightly far enough from Talmberg even in the opposite direction you are instantly warped to Rovna near Skalitz.
+
+Regardless you will end up without a horse now, follow the path towards Skalitz, when you see a bandit looking at a body, stop go around the house sneak up and knock him out.
+
+Then keep following the path you will see another bandit who will run from you, then just keep going till you see one more, he will notice you even if you try and sneak so just punch him out or run.
+
+Continue to the northern part you turn left after the last banddit and follow the path, you will find one more bandit outside the gate. Knock him out or punch him out then go inside skalitz.
+
+Take a savior schnapps and ring from Bianca's body, then go towards the dog barking to get the spade from Zbysheck.
+
+Be sure to exhaust as much dialogue as possible (use the speech check) and then just intimidate him into leaving. Loot the butcher for some money and then take the spade.
+
+Go up to Henry's house, go inside the living room and take back the stuff you left behind.
+
+Ignore clothing or armor as you will already have better stuff now, instead focus on herbs, kits and books.
+
+Unequip all of your clothing before you start digging, as they may get damaged during the encounter with Runt. Make an exit save just in case.
+
+You will then have a nightmare, feel free to punch things till you wake up.
+
+Walkthrough
+Rattay Arc/Making further prep
+Awakening
+You will now wake up at the mill. When speaking to people from now on again make sure to use up as many options as you can.
+
+Go eat the food at the table and then open the chest and get your stuff (leave behind any herbs, books etc).
+
+Now speak to Peshek and agree to do what he asks but also just pay him back immediately, then exhaust all options and ask to be taught lock picking and pick pocketing.
+
+You already know lockpicking but he gives you more picks plus you unlock him as a trainer.
+
+When Peshek leaves to the pickpocketing spot unlock the very hard door to the shed and go inside to find his Store chest, steal 1k Groschen, lock picks and books.
+
+As you will notice during the pick pocketing the Shakes make this harder now too so you will need to be both careful and prepared.
+
+Then let him train you in lock picking and pickpocketing this will cost a bit but its not that bad (stop at level 5 training) but you can't get this money back since you cannot knock him out or loot him.
+
+By now a ton of quests in the world have been activated but we won't be doing most of these only those that help us along the way of getting to the end of hardcore mode.
+
+Now remember now that real play has begun, time will pass and you will get hungrier faster, lose energy easily and have to sleep unless you find a way around it.
+
+Next to Peshek's place is the Tanner, enter the property from the back so the shop keeper doesn't see you, then go into the house and enter the storage room (locked door) and open 2 chests, one of them has money inside. Also take some food you will need it since your almost always hungry.
+
+Then go and knock out the man in black on the property, you will need to wait till he is out of sight of the others and then take his money and gloves. These can replace the Hunter's gloves you had up till now.
+
+Remember to talk to them all about Rattay before hand though, then go to the baths and speak to the proprietress and ask for Laundry, bath and healing wounds.
+
+This is will help save your game and make sure your clothes aren't filthy etc.
+
+Now break into the building (the bigger one), and go up stairs and loot some chests for money (there are clothes but nothing good).
+
+Go back down and when no one is looking breaking into the lockd store room near near the stairs. Inside is a very hard chest with money, a book and lots of potions.
+
+Return home to store them away (pick up a torch too) and then wait till night fall. Return to the bath house, save outside and break inside and pick pocket the sleeping inhabitants, this is to ensure you level pickpocketing as much as possible.
+
+Also go to the second building, also since it's night some guests of the bathhouse might be leaving and you can sneak up on them and knock them out in the dark and loot them. Don't bother pick pocketing walking targets it takes too long and you are more likely to be caught.
+
+I did this with one random townsman and got 2 Special die (lu and fer) and Decorated black hose (better Charisma than other pants so far) and 900+ Groschen.
+
+Once you have done everyone go to Rattay.
+
+Regarding Pickpocketing, for the first perk go with Secret Pockets, followed Easy Way out, then Crowd Control. The remaining points should be used on every version of Pocket Sight. The rest are optional. In general make a save point before mass pickpocketing as bad luck can get you caught.
+
+This isn't bad in terms of getting arrested or needing to deal with guards but you will end up causing them all to run screaming which will make further criminal activity difficult.
+
+Also when pickpocketing sleeping targets keep in mind its easier the longer they are asleep if a certain person is hard to pick pocket right now wait an hour or 2 or if you think what they have isn't worth it skip them.
+
+Rattay at night
+Now we begin. If a guard stops you, use the speech check (if they try to search you bribe them or use the Charisma set).
+
+You will see Beran and his wife arguing outside the camps speak to Beran and you just need to ask everything and then pass a Charisma check (can be retryed) use the Charisma set. Then you can accept the quest even though we won't actually do it.
+
+I mean you could if you ever feel like making a big ol detour to Skalitz.
+
+Anyway when they leave you can start pickpocketing the beggars..........what? Everyman for himself. Oddly the beggars have a decent amount of money on them well some do anyway.
+
+Save and begin your thievery this is just the beginning, Rattay is the best place to steal stuff from, lots of shops, lots of wealthy town folks etc.
+
+Some notable NPCs to pick pocket in the camps are, Kunesh who has a book, Rock, Tonda and Ringlet have a bunch of items but are harder to pickpocket, just knock them out and loot them.
+
+If a guard tries to search you bribe them or use Charisma check (17 or over should do it).
+
+If pickpocketing is too much of a pain to get right don't worry about it for now, if you get drinking habit this might help, reduce shaking from the negative perk that being said it's better not to risk it. There are better ways to steal than pickpocketing anyway.
+
+Now break into the weapon smith, specifically check the chests on the ground floor storage rooms for the money chest with 1.5k groschen. Also go upstairs and loot the chest with queen sheba's sword quest item. Also grab the Herod's sword from the chest in the storage room.
+
+This is one of the better swords in the game and can carry you for most of it, we won't be using it much but there is still value in owning it.
+
+Run through all of the shops in the city and just loot the chest with the money and any other valuable and leave.
+
+The next stop is the armorer.
+
+In the main shop there is some armor lying around to steal, first grab a Bouche Shield the best shield you can have.
+
+Then grab Kuttenberg gauntlets from the shelf nearby, they will replace the Nuremberg gauntlets in your armor set and have higher charisma in general.
+
+Go upstairs and into a storage room with many very hard chests.
+
+There are many pieces of superior armor here, check and compare them all so to improve each set, also steal the 2k groschen. At this point im sitting on about 8.6k. This is more than enough of a nest egg for our needs.
+
+Next go into the other room up here and knock out the shop guard,steal some of his armor that may be useful and the money he and the woman have. Don't go into the next room as there are guards sleeping them and it's not worth the risk.
+
+Here is a list of armor to gain for the armor set from the armorer:
+
+Saxon Plate Pauldrons (replaces previous pauldrons found in chests in storage)
+Dyed Milanese Brigadene (found on shop guard)
+Kutenberg gauntlet (found in shop shelves)
+Meisen Plate Chausses (replaces both boots and chauses)
+Leave and return home to run inventory or continue your spree we have a few more stops.
+
+Head to the Rathause, day or night doesn't matter as much but day time is better for looting the chests in the main building and stealing books cuz everyone is out.
+
+You can also loot the tailor store room in his shop at night when everyone leave if you want another 1K. If you find where the tailor sleeps or knock him out on his way to baths then you can steal his Fashionable hat for the Charisma set.
+
+Btw all of these shops you looted will get their money and stuff back on their own after an unknown number of in game days, so you can do all this again.
+
+During the day go to the Apothecary, give him the money you owe (a measly 50), then buy all herbs, saviour schnapps and the alchemist dream book from him, yes buy so our rep with him increases.
+
+Do not buy recipes.
+
+Buy Nighthawk, bard and cockeral potions and whatever other potions you may want as well.
+
+This will cost a couple thousand of groschen.
+
+Now go around the building and find a side door, the alchemy station is here and the locked (hard) door nearby leads to the storage room for the alchemy shop.
+
+Unlock the 2 chests to get access to his remaining (non shelf inventory) and your money back. This time take all the recipes.
+If you read them they will be added to the herbarium near any alchemy station even if you cannot read yet.
+
+Later at night also open the chest in the main shop to get the remaining recipes.
+
+Go back to the apothecary and do beginner alchemy training.
+
+Cheating at potion brewing
+Now we are going to level our alchemy skill in preparation for later in the game. As you will know from a normal run potions can be very helpful for achieving many objectives, such as dealing with troublesome speech checks, fighting and even helps with stealth.
+
+Some good examples are Nighthawk which allows you to see at night easily (unless indoors) allowing for much easier navigation during stealth operations and so on. Cockeral potions provide energy to avoid needing sleep (which in hardcore can be valuable to avoid wasting time). Amor and Bard potion can help to pass Speech and Charisma checks as needed. Hair of dog removes the effect of alcohol as well allowing you to consume certain alcoholic potions and not be reduced to a drunken mess.
+
+There are others but probably the most important is Saviour Schnapps, having the ability to make them saves you a lot of money and time as you will have more ability to save as needed when you can make your own stash.
+
+In combat for this run you won't need many potions aside from healing and those that buff you to ensure survival but you will need Bane potions or Poison to put on to Arrows when you inevitably face Runt. Aqua Vitalis and Bowman's brew among other potions can also help in this endeavor.
+
+For now we are simply going to use the herbs we stole and the ones you have back in your chest (and any others you can find) to make some potions
+
+That being said its important to avoid using some herbs as you will need a supply of them later. Make sure to save up a large supply of Valerian and Mint for later in the game.
+
+When potion brewing the potion you get depends on the accuracy of the recipe. 0 mistakes will get you 3 potions of the desired recipe (even if you don't know the recipe), every mistake will reduce that number with 2 for 1 and 1 for 2 and then getting an unknown potion for any more than that.
+
+Boiling is ALMOST always optional and can be skipped in most recipes when in a hurry.
+
+So here we are going to make some easy potions quickly to raise the alchemy skill level.
+
+Now we are going to prepare some Marigold Decotion, you need two 2 marigold and 1 nettle per attempt. This is simple as Nettle is found pretty much everywhere and Marigold can be found nearby Peshek's house (right outside) and around the baths. You can also use those you stored away from Rattay.
+
+We can ignore the recipe and just do the following:
+
+Add water
+Add 2 Marigold and 1 Nettle
+Finish
+This will give you 2 potions and you will reach level 1. You get 24 exp per success this way and will get 2 potions every time.
+
+Our ultimate goal is to reach level 13. Below are the perks to get per skill point earned.
+
+Level 3: Witcher, as it will let you drink more potions when needed without getting stuffed easily etc
+Level 5 Trial and Error, allows for 1 more mistake when brewing potions. Meaning with the above method you get 3 potions.
+Level 8, nothing
+Level 10, Bundle Alchemist and Routine I (Do not use Auto Brew to make potions when grinding it will only give a tiny amount of EXP)
+Level 13, Routine II.
+Alternatively, to avoid the above work, buy/make 60 Cockeral potions and store them away over time. Technically speaking this is faster if you don't intend on using Cockeral potions in your run which to be fair you don't need much of if you can manage to stop at Baths and heal all wounds (just dont ask for a wench if on a virgin run). Also you can use other potions to restore energy as well if you have a good supply. Furthermore if the only issue is the debuffs when waking up you can just wait till they stop.
+
+Don't worry about running out of ingredients, just come back to it later. This isn't something we immediately need. Side note: you can drink some of the Marigold decotions you made to recover lost energy and Nutrition lost while making them.
+
+You can also make poison with Oil, 2 Herb Paris and Thistle or Bowman's brew with Spirits, 2 Eyebright and St. John's Wart.
+
+As a bit of an aside you can also buy or rob Military horse shoes for your horse from the blacksmith (i recommend stealing cuz its expensive).
+
+Now its finally time to meet Radzig and continue the main quest a tiny bit.
+
+Bernard and Hans
+When you reach Radzig things will get moving.
+
+Then go find Bernard at the training area. You can skip basic training also i recommend not wearing armor to avoid it being damaged.
+
+When you finish go to the archery range and you will do some archery and compete with Hnas, dont bother trying to win your shaking hands will make it a pain even with a good bow and the reward isn't worth it.
+
+Then in the 2nd fight with swords, you can fight to win or lose it again doesn't matter to the long term.
+Don't be upset if you lost or anything if you fought him with armor he wouldn't have been able to scratch you but you would need to pay for the repairs.
+
+After that speak to Bernard and go see the Bailiff.
+
+Then you will begin the next quest. If it's too late in the day go and brew some potions till morning, wait or sleep till the right time.
+
+Remember that you can now go to Bernard and ask to train. It is important you do this before certain parts of the story.
+
+Go to bernard and learn a combo then practice with a sword (long sword) and level it until Main level reaches 10 so you can get the first aid III and Infamous perks.
+
+You should also level Strength to 12 and Agility to 8 to ensure you can use certain bows. Furthermore level Sword/Axe/Mace to at least 3 and then speak to Bernard about Master Strikes, he will then fight you, just fend him off and land as many blows as you would in a normal fighting session and done. Strength at 12 is also good for getting Mule III. If you haven't already also get Tight Grip in the Strength skill tree.
+
+A great way to build Strength and Agility quick is just fighting bernard in hand to hand (with armor on).
+
+When ready go to Nightingale and begin the tour. Solve the dispute between Jane and the Armorsmith using either the speech or Charisma check.
+
+Regardless get through the whole thing, then play a quick round of dice with Nightingale.
+
+Then in the evening go and ring the bell before returning to the Tavern to have that short fist fight with Hans.
+
+The next scenes will begin and your next major questline will begin. Before you talk to Hans the next morning to begin you need to go speak to Bertholdt the hunter of Rattay and take his side quest Bird in the Hand.
+
+We will never complete this quest. This is because the reason for taking it was to get the bird traps, these are special items you can drop which will create markers on the map where they are dropped.
+
+In otherwords it can be used as a makeshift position marker on the world map allowing you safer navigation. Make sure to have the quest active
+
+Now go meet with Hans at 8 am.
+
+The Prey
+It's better to do this without a horse on a merciful run on hardcore. Just walk alongside Hans while he talks until the game fast travels you the rest of the way.
+
+When you arrive speak to Hans and get him the Wine and Bacon from his horse. Talk to him and choose as many dialogue choices as you can and talk about Skalitz, the more speech exp the better.
+
+Now wait until 6 am. Have some potions or food on you to restore nourishment and energy if needed.
+
+The next morning agree to the competition, just wander around (be aware of your surroundings and hunt some hares then come back, if you are back early just wait till past 12.
+
+If you hunted and looted 3-4 rabbits worth of meat you will get 100 Groschen for this.
+
+Save before the next part and either store away, cook and eat or throw away the rabbit meat.
+
+Then follow Hans until a scene plays.
+
+After the scene hans will go off chasing the boar leaving you behind.
+
+Follow after him, if you get lost and yes you definitely will, use the bird cages to figure out where you are and what direction is which.
+
+You will find the Cuman campsight where Hans is held captive north west part of the quest area, use the cages to help you reach it then save.
+
+The easy and smart way (and good for Merciful) is to sneak up behind where Hans is tied up untie him and quietlt sneak off with Hans. Hopefully you aren't noticed.
+
+If you are reload, wait and knock them out and then rescue Hans. You can risk a fist fight with one if you knock out another, but I don't recommend it.
+
+With this the Rattay arc is over.
+
+Walkthrough
+Neuhof Raid arc
+A Horse, sleuthing and more
+For the forseeable future we have overcome most of the needed prep for the main story and will now mainly just need to follow the main story with some obvious exceptions.
+
+Anyway you finally have a horse (it kinda sucks) but it's better than nothing.
+
+You can equip the green saddle and military horshoes if you want and then follow the others or ride on ahead on the path to Neuhof, when you reach the stables the quest will proceed.
+
+Save here for good measure.
+
+Now in this area in the place where Bernard and Zora are there is a hard door in the back, lock pick it (nobody will do anything) and then go inside and open the very hard chest.
+
+Grab the Noble Saddle (4 saddlebags) and Noble Bridge for the horse and Golden Spurs for you. You should also take a Caparison for the horse as Armor.
+
+Now you have all the best Horse gear. Later we can get a better horse. You can also steal the money in the chest.
+
+Speak to Jakub and choose the first aid option. Choose all questions and then speak to Zora and ask as many questions as possible, then leave and follow the trail of blood.
+
+Go to the main stables and speak to Mark, where your Charisma set and use the Charisma check to get him to open up, ask all the questions.
+
+Now return to Bernard and he will have Ruda accompany you, this is important for Merciful.
+
+Now go north of where mark is into the forest, follow the path until you reach an open path with blood stains, examine it to trigger the next area of the quest to appear.
+
+Don't move too quickly and let Ruda keep up. When you find them either knock out the first guy before he can act or enter combat and let Ruda kill him, you will need to run out of range a bit, then once he's dead you can loot him and Ruda will tell you to go get Bernard.
+
+Then go back to the bandit and wait for Bernard. The Bandit will die as soon as he arrives, loot him and find the quest item he has.
+
+Now return to the stables, speak to Jakub, Mark and Zora about the hoofpick and Ginger.
+
+Ginger, Red Haring....get it?
+The next steps involve finding Ginger and interrorgating him as soon as possible. Speak with Bernard before setting off, he should be on the way back from the forest.
+
+Now we aren't going to waste our time going chasing Charcoal burners, equip your Charisma set and go to the middle of Neuhof to where the shrine is and follow the path going north (the opposite direction of Rattay and follow it to the Charcoal burners, if you get lose use Bird cages.
+
+Speak to the Spokesman and then use the Charisma check. Return to Neuhof and then follow the river near here west to the next group of Charcoal burners.
+
+If you aren't already use your horse to get around faster, when you reach the Charcoal burners near Talmberg, go and speak to the Spokeman and do a charisma check. You can lie but its probably better not to.
+
+Ask for all the details about the Bandits location.
+
+Agree to take care of the bandits and return to Bernard, ask for his help with the Bandits and you instantly warp to them and Bernard and his allies will kill them off for you.
+
+Now return to the Charcoal burners near Talmberg and report them dead. If it gets late just wait through the night.
+
+Finally you know where Ginger is, the location is marked on your world map so just move in that direction until you see the Shed.
+
+Go inside and speak to Ginger and get as much info as possible before you let him leave, do not bother helping him go back to the Stud farm it's too much work for what we need done right now.
+
+Tell him to go back on his own and then head back to Neuhof yourself.
+
+If you don't mind a detour stop in Ushitz further north and go to the stud farm here to buy a better horse (though you can stop here another time too).
+
+The best one speed wise Kanthaka, you can trade in Pebble for it (don't worry nothing on the horse is lost and you can just equip the new one with the gear you stole before.
+
+You will need to pay 2.6k before haggling but it's not a big loss when you have around 10k+.
+
+Now return to Neuhof and report to Bernard, the path from the Ushitz Stud farm leads right back to Neuhof. The reason we wanted a fast horse is to run from ambushes on the road.
+
+In general in hardcore you have no choice but to follow roads to get to where you want but as you must be aware this comes with the risk of occasional ambushes, which are always around 3-5 enemies vs you alone which in hardcore is just suicidal. As such a horse ensures you can just run the heck away asap.
+
+Anyway when your back speak to Bernard and report, then go to Radzig nearby and do the same.
+
+Finally head back to Ushitz.
+
+Godwin, Limpy and Reeky
+Arrive in Ushitz speak to any townfolk to find out where Limpy Lubosh lives and then go to his house on the south end of the river through town.
+
+Watch the scene and then ask the bailiff everything. Then speak to ALL of the townfolk present and ask them every question.
+
+Check the body, the head, the torso and the blood writing.
+
+Now since your in Ushitz you can learn to read from the local Scribe BUT if you are aiming to do the Pribaslavitz DLC (and get all the trophies) you should hold off, otherwise do it.
+
+Regardless what you choose to do about reading go and speak to Godwin.
+
+Equip your Charisma set, a Charisma stat of 16 or higher is enoug to get him to spill the beans. It also saves time and lengthy night of drinking which would end in you being unable to get the virgin trophy.
+
+Anyway now on to the next place Ledetchko.
+
+It will be easier to get to Ledetchko the long way rather than the short way. Return to Neuhof, then take the road north west to the Inn at the Glade and then proceed on a south west road from there.
+
+Alternatively you can return to Rattay and follow the northern road from Peshek's mill.
+
+Remember this quest is on a time table, you can't strictly fail it but its easier depending.
+
+Speak to the townfolk about Reeky, exhaust all dialogue with several people and then speak to Adela and do the same. Then go to Reeky's Father at the Tanner, use the Charisma set and pass a Charisma check and convince him to open, once again exhaust all dialogue to get as much information as humanly possible.
+
+By now your main level should reach 11 or be a bit lower and Speech at 8 (natural) choose the Troubador perk as it will let you do the bathhouse stuff for free, which isn't a big deal but its better than the other stuff which is pretty mediocre otherwise since haggling isn't very useful when we can steal the money back.
+
+Then head to the Inn and speak to the Innkeeper, Bribe him, pass the Speech check or intimidate him either way after that exhaust all options.
+
+Now you will get 3 objective markers, go to the one north east of Ledetchko.
+
+When you reach the cave, save and equip full armor.
+
+Speak to Reeky and exhaust all dialogue.
+
+Immediately after the scene ends save.
+
+You now have two choices, fight the enemy or run.
+
+If you fight do not kill any of them, you just need to have them surrender or be knocked out. You can get one of them by sneaking up behind and doing a stealth knock out.
+
+Reeky helps but he can be easily killed if all 3 gang up on him, so he isn't as much help.
+
+If Reeky ends up killed or you kill one of the bandits reload, or if you dont care what happens to Reeky at all just run away from the fight after calling your horse.
+
+One useful strategy is that if you always fight the same enemy as Reeky and manage some good support attacks on them while Reeky is attacking you can let Reeky land the finishing blow.
+
+When their all knocked out or dead, loot them namely you want to loot one with a black hood with triagular tips instead of square ones you will need to get it repaired at a tailor likely but its a very hood which improves your stealth stat unlike other hoods. Steal their money and food too.
+
+Then speak to Reeky, you can ask more details about Runt and Neuhof, then decide his fate. You obviously can't kill him ona merciful run, and taking him back to Rattay will prolong things so just let him go.
+
+Then travel north and reach the mill on the map, find Mirka (Girl in a green dress). Speak to her in the Charisma set and pass the Charisma check and then save.
+
+Meet with her behind the mill and then when a bunch of thugs show up and ask about Timmy say you don't know where he is and use the Speech check to point them towards Rattay.
+
+They will leave Radan with you. He doesn't do much so sneak up behind him knock him out and go find Timmy.
+
+Timmy can be found in the farm south of Merjohed, its marked on the map so you can find it easily.
+
+Speak to Timmy clear the Charisma check, listen to him and let him go and then go north to the camp where Radzig is.
+
+Report to him the stuff about investigation and then the bandit camp locations.
+
+Now we need to do some prep. Go to Samopesh and then Sasau (follow the road and you will avoid any issues).
+
+Repair you gear and use the baths as needed. Go to the armorer and enterer the building opposite the shop to find a storage room behind a hard door which has a lot of very hand chests. Grab the money and the Madeburg pauldrons to replace the ones you are wearing.
+
+Sasau in God's hands side quest and sneaking prep
+After doing the above go to the Monastery and go to the infirmary, if you haven't yet make 5 poisons and 1 Lullaby. Then get a Comfrey, and some bandages.
+
+Now speak to Johanka to begin the side quest.
+
+Ask her about everything. And then first and foremost, go out and find the cows nearby.
+
+Then go to Nicodeamus, ask him about the wounded from Skalitz and then go to the room where they are.
+
+For the insomniac give him the Lullaby.
+
+For Semek give him a Comfrey.
+
+For Thomas check him, then speak to Johanka, use the First aid check (you can do this if you have First Aid III). Then go set the leg.
+
+The Custodian will pop in after that, don't bother with this speech check it's too high and even then it's apparently buggy and not worth it. Just say you won't intrude. Then speak to him again and bribe him to get the aid for the Skalitz folk.
+
+Then examine the rest of the injured. Give Hannes from Skalitz 10 Bandages.
+
+Check on Thomas and then finally check Phillip.
+
+This one is the most out of the way one, speak to Johanka and then ride ot Rovna, speak to the only man found here, then when asked agree to help look for a priest to trigger A man of the cloth quest.
+
+Now go north east of Skalitz to a farm and speak to woman here and clear all the dialogue. Then go the cross west of Skaltiz (you can stop inside to get the treasure Beran told you about if you want).
+
+When you find the cross in a forest, follow the river west until you reach Father Simon being watched by some Tramps. Walk up to them and the scene pass the Speech/Charisma check and then speak to Simon.
+
+After some convincing get him to return from exile and then speak to him about Phillip.
+
+Go back to Rovna to report about Simon and then go back to Sasau and give Phillip an Artemesia potion. Now wait a day or so.
+
+Then check in on Semek and Phillip and speak to Johanka to say you can't do more completing the quest.
+
+Now go to the baths, repair gear and prepare before setting off for Talmberg.
+
+Walkthrough
+Infiltration/Pribaslavitz arc
+Infiltration begins
+Make your way to Talmberg and then head north from the castle, follow the instructions to make your way to Pribyslavitz.
+
+When you arrive, run past the guard and into the forest to your right and then hide until the Cumans lose sight of you, wait till night fall and save.
+
+Use Nighthawk potion and padfoot potions. Back track and enter the Cuman camp from the back way (through a shed).
+
+Now inside the campsite, knock out any Cumans on guard, do not enter any of the tents, just poison the two pots and burn the arrows. Be warned when you burn the arrows it will immediately alert all the Cumans awake in the camp, so do the pot first hide and wait for the cumans to run to the arrows and then do the 2nd set,
+
+Before leaving climb the steeple to the top so that Henry make note of it then exit the camp.
+
+Sneak to the 2nd bridge. Ignore the enemies here just get close enough so Henry makes note of it.
+
+Then go to the west most entrance into village you need to sneak past the Bandit camp and walk along the edge of it and go down the slop to reach here, there are 2 or 3 enemies guarding it either go around it or knock them out and follow the path until Henry notes it.
+
+Now the final bandit camp is iffy, there may be a cutscene when you near the church which will alert the enemy to you, because you were standing still the entire time. So avoid the trigger and enter the camp, honestly this one is very tricky to do without being seen. Make sure most of them are asleep them sneak in poison the pots, light both the arrows and make a made dash out, get on your horse and rush out of pribaslavitz through any exit and your mission is complete.
+
+Return to Radzig and report back.
+
+Be sure to tell him that there are a LOT of enemies. Choose all the options and be sure to tell him accurate info regading the archers (i.e well placed) and then be sure to tell him of your sabotage.
+
+Now you will be told to go to Talmberg and inform Divish.
+
+But first we have some prep to do. Make sure your armor set is fully ready, get at least 40 Piercing or Better Piercing arrows from blacksmiths or whereever.
+
+Then go to Herbalist in Samopesh and buy 1 Bane potion, find some Fly agaric growing nearby and buy Belladonna and worm wood from the herbalist.
+
+Add Wine, 2 Belladonna and 1 Wormwood and put in Vial this should give 2 at your current level with these mistakes if you are at level 13 after the first go you can autobrew 3 at a time with Routine II, otherwise keep doing it normally.
+
+When you run out of Belladonna, go to Talmberg and then go north to the Herbalist of Ushitz and buy 2 more Bane potions and more Belladonna. Continue brewing.
+
+Now use the Bane potions on your Sword and on up to 40 piercing arrows. Save HERE.
+
+Make your final preparations and then speak to Divish.
+
+Baptism by Fire
+Before the fighting starts armor up and follow the army, stay in the back and let them do the heavy lifting.
+
+Stay out of combat and wait till you breach the Cuman camp. Remember if you do fight stick to your fists.
+
+Any damage to your armor should be repaired with kit when the swords become grey.
+
+Then deal with the archers cuz otherwise the troops will stop some will be dealt with during the fighting but the rest you need to knock out with your fists this is relatively easy.
+
+Then the bandit camp again stay back and wait it out.
+
+After the scene plays its Finally time to fight Runt.
+
+Unlike Normal he will fight with very good helmet. If you are confidant in your ability to perfect block, Master strike and land hits then use a sword, with the poison on it the fight will end after you deliver a good few hits.
+
+On the other hand you can play chicken while peppering him with poisoned piercing arrows, a good one to head will do wonders.
+
+Regardless of your method you MUST defeat him otherwise you need to do the WHOLE raid again.
+
+Btw for those on Merciless killing runt won't count and it won't add a number to the stats page.
+
+Walkthrough
+Merjohed and Jeyzek arc
+Questions and Answers and Sickness
+Now go to the upper castle for a scene then go to Merjohed. Speak to Mathias in the horse farm shed, ask all the questions. This starts pestilence.
+
+Next find and speak to Melichar, agree to help, then go visit each place with the cross on the door to get info about the disease.
+
+In one house you will need to go out back dig a grave and carry the body to it. The next one in the Grocer you need to pretend to be their brother with a speech check which you should pass. Entering Straws house will cause him to threaten you, you can't beat the speech check unless you take a bard potion, otherwise intimidate him.
+
+Worst case he engages you in a fist fight just beat him and then examine his wife in the next room.
+
+Then go to Vincent in the house on the east of town, talk to him and he will trigger a quest, ignore it and refuse cuz you do not have the time.
+
+With that done make for Sasau. Follow the road to Samopesh then Sasau.
+
+Speak to Johanka about the situation in Merjohed then to Nicodeamus.
+
+Be sure to tell him that half the village is infected and that all the animals died. If you can read go read the book he has and then report back with water poisoning.
+
+If you can't read dont worry and tell him you can't.
+
+Then give him the correct symptoms.
+
+Wait till tomorrow. if you didn't know how to read, not knowing how to read will result in a few deaths but its frankly not going to get in your way, as the criminal is the last to die.
+
+Regardless after the fact speak to him again and then ask to help make the potion the recipe is added to the alchemy station recipe book.
+
+You can find ingredients on the shelf or in his chest.
+
+Take the potion and return to the Merjohed.
+
+Now wait for Nicodeamus and give him the potion then go administer it to everyone including the bandit.
+
+If you screwed up any of the important steps and didnt know how to read etc, an X number of people will die and in the worst case so will the bandit.
+
+Alternatively you could skip all this disease stuff, break into the shed with the bandit and steal the note in his pocket. You will need to do this anyway if you mess up this quest.
+
+Then go report to Radzig. Hand him the letter you looted from the bandit and then go straight to Sasau.
+
+I'm going to assume you took the shortcut in this guide cuz frankly all of that Merjohed stuff is too much work.
+
+When you reach Sasau speak to the inn keeper at the inn near the Monastery.
+
+Then you will get a new destination near Rovna.
+
+All of this being said there is a way to skip over all of this nonsense by finding the Counterfitters yourself.
+
+First go to the Sasau baths get the full treatment (minus wench) and then buy an amor potion.
+
+Ride north towards Rovna.
+
+Follow the road until you reach a house and a river to your left follow the path east, take the left fork.
+
+Follow the path east until you reach a bandit camp, outside a cave. Save here. Take a bard potion.
+
+Rush the camp don't fight just run through the cave until a scene plays.
+
+Surprise!!! You found the Counterfitters!!!
+
+And you didn't need to do any of the nonsense related to it. Unfortunately if your Speech isn't high enough he will just attack you which is fine.
+
+Unlike other fights even if fight him with a sword he cannot die due to story reasons so equip your strongest armor before meeting him and just fight with everything you got. It's not hard if your used to combat, you can also use arrows and piercing arrows. Poison is fine cuz he can't die as i said.
+
+Now Return to Rattay and speak to Radzig again.
+
+Then go speak to Bernard to get the key.
+
+Then go to Jezyek's cell, speak to him and be amicable to get all the info out of him about the Crimps in Sasau, the monastery and Erik.
+
+Report back to Radzig and make for Sasau once more.
+
+Walkthrough
+Monastery and Vranik arcs
+Getting in the Monastery
+Arrive in Sasau and see Thomas in the Infirmary. After he tells you where the crimps show up go to the church (not the monastery) and select use in front of the alter.
+
+Speak to the crimps and be sure not to say anything that will set them off, then agree to the plan.
+
+Now go to the Inn near the Monastery at night if its earlier you can find Karl and Manfred drinking, if its late their upstairs in the furthest room asleep.
+
+The writ you want is in the Easy chest. You can also knock out Karl and take his hate which has 20 Charisma.
+
+Now you cannot enter the Monastery without being able to read, it is literally impossible to pursue the no killing route without being able to read now.
+
+So if you want to get all of the From the Ashes trophy i suggest going to deal with the Pribaslavitz stuff now as one trophy requires you to be illiterate.
+
+From the Ashes detour
+This is a bonus, for those who want it.
+
+First go to Divish in Talmberg and then return to Pribyslavitz. Go to the Bandit camp and speak to one of them, you need a high strength stat to make them go away, if you are lacking take an Artemesia potion and if that still for some reason doesnt work bribe them with 2k Groschen.
+
+Then untie Marius (Dont skip the tour).
+
+Then after it speak to Marius and then during the conversation with Divish you can pass a speech check to get more money for the ransom you paid truth or lie.
+
+Then explain the situation in the ruined town.
+
+Then take the announcement to the Bailiff in Rattay then go with hime outside for the announcement.
+
+Now we can begin but before going back to Pribyslavitz steal some coin from the shops in Rattay and anywhere along the way you need A LOT of funds from here on out and trust me when i say the normal way is no good.
+
+Head back to the town which is now cleaned up quite a bit. Speak to Marius and go through all the dialogue options. When asked about his wage i recommend choosing to give him a smaller wage as that is the most managable speech check.
+
+Ask everything you want and its time to start.
+
+Building a town
+First put the money needed in the trunk, I put around 20000 so all of my money.
+
+Now Build a woodcutters camp, follow Marius to the area it will be built and then speak to him to begin and a few days will pass.
+
+Then speak to him again and do the roads and bridge. Then after a few more days, the next thing is a trader's store.
+
+And now you are left with 10k..............Just like that.
+
+Anyway now you need to supplies to build some places as well, skilled labor to make improvements and more.
+
+Next Build a Beehive. Now we need Grains to build a Bakery. Take some money from the chest (about 500 should be enough) to go buy the Grain.
+
+Also if you see a quest pop up in the town it means you need to do a judgement. The judgements vary and some of them affect the income of different buildings, reputation and citizen numbers, so with that in mind USE THE WIKI, google Kingdom come deliverance Judgement and check that page because im not copy pasting it all here there are too many for a side activity and their randomized.
+
+Some judgements can be really badly timed so i recommend saving before even doing them if you do you can reload and hope for something else or just skip it for today.
+
+Go to Samopesh and speak to the Bailiff there he will give the cheapest price out of all options.
+
+Return and begin construction on the Bakery, this means no Butcher but its a better choice because it will earn more money than a butcher. Eventually anyway.
+
+Next you are going to improve the Bakery by adding a Drying shed, speak to Marius to do it.
+
+Eventually you may get a Judgement to Hire Sylvester as a baker, agree to do so when it does to further increase Profits.
+
+At this point we should be out of the red so to speak, meaning we aren't losing money at least.
+
+But we still need to earn A LOT, to be able to continue construction.
+
+Now we are going to get some labour for our existing facilities. While also stealing more money from towns.
+
+We also need to do certain questlines.
+
+First go to the woodcutters camp between Ledetchko and Inn at the Glade, speak to Raspberry and he will agree. This will cause a Judgement later with him and his uh...........baby mommy and you will need to decide on the result, letting him remain regardless will increase the earnings he brings but you can also pay off the woman with 1000 G which is really unfortunate depending on timing. I suggest just letting Raspberry stay and dont pay the woman.
+Go to Rattay and speak to Kunesh. Pass a speech check and he will join.
+The last one requires you to complete Aquarius side quest. Start it by speaking to the Bailiff. Then complete the quest and don't give Kornelius a job. Speak to him after and offer him the merchant job, use a charisma skill check with 16 or higher and you should be able to recruit him.
+Make your way back to Pribyslavitz while looting shops (namely blacksmiths, weaponsmiths, armorers, tailors and coblers) in every town Sasau and Rattay being great ones. Steal the money and you should have over 10000 when you reeach Pribyslavitz.
+
+Before that stop in Talmberg quarry and speak to Rupert, you need Stone to keep building. Use the Speech check to reduce the price to 3000.
+
+Then pickpocket him to get the money back (save before just in case).
+
+Return and start building the Tavern. Then up grade the Tavern to get both improvements.
+
+By now you are making a good sufficient income meaning at least 1000 G per day which is good.
+
+Now you need to make prep for a Forge as well as bringing more people in for the Tavern and Forge.
+
+Make your way towards Sasau, stop in Merjohed on the way or more specifically the Mill near it where Timmy's sister Mirta is. Speak to her and as long as you didn't kill Timmy she will agree to join as Tavern staff.
+
+Now go to Sasau.
+
+Go to the Inn and speak to Mathew and Fritz, you need to do their quest line to have them join the town (but we will have them join last if at all but through them we gain access to a quest which unlocks a different skalitz refugee, Adam.
+
+Anyway speak to them and begin A Friend in need quest.
+
+Next go to the Sasau charcoal burners (or any charcoal burners) to buy the Charcoal needed for the forge. You can pick pocket it back again.
+
+Then go speak to Zach and take the quest he has. Then go speak to Ota to begin inform him of the duel. Then tell the Bailiff.
+
+Also remember to loot the money from the shops in town. Save and then begin the duel.
+
+Keep trying till you win.
+
+Then go to Ledetchko and speak to Miller here, pass the Charisma check. Once you have confirmed an opening for Matthew and Fritz report to them to complete that quest. Then go back to Pribyslavitz and make that Forge. Be sure that you looted enough money to be able to make the forge you need 10k.
+
+Then when thats finished upgrade it with an armorer.
+
+Go back to Sasau and speak to Zach and invite him here next, you can do a speech check (14) to get some money out of him too. With that done, just relax in town for a few days doing judgements.
+
+https://kingdom-come-deliverance.fandom.com/wiki/Judgement
+
+When you see the Perfectionist Trophy pop (focus on judgments which increase or maintain income but not any which decrease it), avoid bad rep and loss of people if possible too.
+
+When it pops it means you have a 2000 G profit each day.
+
+You can also build a Stable and its improvements for further profits.
+
+Next we are going to gather more people as needed. Go to Neuhof to get Mark, you need to convince Zora either pass the speech check or pay her 500 G.
+
+Then speak to Mark to recruit him.
+
+Go Ledetchko to continue the fitz and matthew quest line. After resolving the issue at the Mills in Ledetchko regardless of how, wait a few days and find the two at the Inn in the glade and begin the next quest.
+
+For this one you need 3 Cuman full face helmets and 3 body armors (any kind that is armored), this will be a bit tough but go to the camps marked out when you talk to Andrew (pass a speech check when mentioning coin at 9 speech) and knock out the patrolling or sleeping cumans and loot their gear and return, this is easier if you got this stuff ahead of time. Also it needs to be in decent condition.
+
+Then you need to run around to Talmberg, the Charcoal burners near Talmberg and Ushitz to speak to 3 villagers spreading cuman rumors, then get a dog skin from a tanner, random chest or from an actual dog, boar tusks from a boar or sold from a herbalist the one at rattay for example and chicken/raven feathers. Chicken feathers can be gotten from any chicken coop in towns.
+
+Submit them all to complete the Masquerade quest.
+
+Then speak to Andrew to begin Besmirched. Go to the basement of the tavern and find Adam's cross in a chest in the 2nd room. Find the thief in the charcoal burner camp south west of Pribyslavitz, he's the bald one.
+
+Examine the tea kettle outside, then speak to him and mention the kettle and threaten him (strength check) to have him reveal his stash which will be marked on the map, you can knock him out for another bag and then return to Adam in Rattay and give it to him.
+
+Now you can invite him to Pribyslavitz. Finally go back to the Inn at the glades and speak to the armored Matthew.
+
+He will inform you of a job relating stealig from quarrymen, don't turn him down tell him you want to think about it. Then go to Talmberg raid the chest in the tower (the one before Stephanie's room) and take the money. Return to Mathew and say your in and the quest will instantly complete.
+
+You can steal Matthew and Fitz's share via pickpocketing too after giving it to them.
+
+Then speak to both of them invite them to Pribyslavitz, beware these lazy morons will be nothing more the deficits to your earnings until a judgment related to them pops.
+
+Now that everything else is settled, Just wait a few days to build up money to build the Ratthause and Church. This is because while they do technically have some use they do not bring any profit and are a cost only construction which will add to your losses rather than gains so it's better to wait until you have enough to full upgrade both.
+
+To avoid losing money afterwards and to maximise both yours and the towns profits, just wait enough days that the money inside the chest goes up to 50000 or more.
+
+At this point you can safely take around a thousand per day for yourself even the town is an endless money fount and nobody will think twice about you taking the money "to further develop it".
+
+Either way complete the Rathause (and extend it) with all improvements, then do the same with the church. This in total will cost around 50000 as a i said above but you will of course keep earning on days it is built.
+
+Once everything is done you will be finished and you will be told to report to Divish. If you do this while Illiterate you will get the related trophy in addition to the bailiff one.
+
+Also 1 Judgment will only unlock when the entire town is complete. For that one SELL THE TIMBER.
+
+Before you leave the town for good or for now just take out all the money you need from the chest leave some behind just in case, or dont.
+
+Report to Divish and then go to Ushitz.
+
+Detour over back to work............uh more work
+Go to Ushitz to learn to read if you haven't.
+
+Next we are gonna do some prep for out Monastery infiltration.
+
+First sneak into the monastery and place 2 lock picks and 4 Saviour schnapps in the herbalist room chest. This will give you the means to save and lock pick inside without issue then. Transfer all your stuff into the Inn chest or to the Horse.
+
+Then in the morning meet with Porter.
+
+Acess the chest and you will enter the monastery.
+
+Immediately when inside skip the tour and explain about Pious to Antonious, don't tell him the reason and dont agree with who he thinks it is, then confront him about being Pious. Agree with his excape plan.
+
+Listen to all the details and then go collect your stash. Then go collect the stash you left in the alchemist room chest.
+
+Then go into the kitchen at night when every is asleep and use the paper to order the blood. Then at 6 am in the morning go collect it, don't worry about being seen.
+
+But when moving around or going against your schedule or if you have done so be sure to avoid being seen by the higher ranked monks as they will try and jail you for a few days for it. So save when you can.
+
+Once you have the blood wait or find Antonius. Then wait in the dorms until 6 pm.
+
+Then meet him at the balcony next to the dorms and follow him out of the monastery, choose to let him go and he will give the die to you.
+
+Now go meet the crimps at the location marked on the map.
+
+Equip the Charisma set and show them the die, pass a charisma/speech check if needed and your done.
+
+Now we move on to Vranik. Be sure to have a Nighthaek potion or two before going.
+
+You can enter by showing the special die or passing a charisma check (17 is good enough).
+
+Scout the enemy camp be sure to have the objective completed notification pop this may take a lot of wandering around or a little its a bit random just keep walking around the camp and make sure to note the lower wall, outer and inner wall, the tents and the number of men.
+
+Then go see Eric.
+
+When you enter his room you can do a bit of a trick to make life easier later. If you have the Master thief perk on lock picking then you can instantly unlock both chests in the room. Unlock the chest behind Erik and place a lock pick inside or even all your gear if you are so inclined
+
+Then you have to go meet Combat master, beating him isn't needed you can lose if you want. But if you want to win equip your armor.
+
+Regardless of the outcome return to Erik and SAVE HERE NOW BEFORE YOU NEAR HIS ROOM.
+
+Another trick which is a bit iffy because lock picks are small and hard to see is to drop a lock pick outside the shed you will be locked up in so you can pick it up after and open Erik's room.
+
+Then after the scenes agree to take Zbyshek's help. You can do a skill check to find his reasons.
+
+Regardless when you leave you need to get your stuff back but it will be tough. Erik's room is locked but a bandit may go inside a little bit after you wake up, follow him in and knock him out, he has a lock pick so use that to open the chest.
+
+Or if you kept a lock pick inside Erik's second chest use that.
+
+Either way once you have your stuff save and then RUSH OUT OF THE CAMP AND JUMP OVER THE LOW WALL.
+
+Drink the nighthawk potion or any healing potions you need and head for the meeting place with Zbyshek. Be careful of the cliffs and stay hidden once the enemy is off your butt just save and look for Zbyshek (marked on map). Then stay true to the deal and have him bring you to Rattay.
+
+Then when you get back its better to keep your agreement with Zbyshek and you are finally in the home stretch of the game.
+
+Leave your room, speak to Bernard, make your prep and reach Talmberg before the 15th hour.
+
+SAVE when you arrive.
+
+Speak to Divish and then the operation will begin in earnest.
+
+Raid
+Equip your armor asap and then raid begin the raid. Complete the objectives as they come but let the other soldiers do the killing.
+
+You can drink a nighthawk to make things easier to see.
+
+For the first part the main gate just hang back until the enemy is dead.
+
+During the 2nd part DO NOT fight RUN to the other side of the camp just run past enemies until the objective is marked complete and you will be moved to the 3rd part.
+
+For this part let your allies do all the damage you can pepper the enemy with punches but nothing more. Then let them break down the inner gate and defeat the last group of enemies.
+
+After the battle ends go to Erik's room and pick up the paper and return to Hanush.
+
+You will then begin another attack while in Talmberg. You need to lower the gate for your allies but this is easier said than done.
+
+If you rush the place where the lever is you can easily end up killed by the enemy. Wait it out fight some enemies with the other solider (using your fists and slowly free them up so they can move more freely and then go towards the goal and finally reach it and press X to succeed. The key is to take few risks as possible.
+
+Also it should stated you can use potions as needed but I didn't need anything aside from Nighthawk during the Vranik portion, as you don't do much or any fighting.
+
+Now we have entered the final phase of the game, the Talmberg Siege.
+
+Walkthrough
+Talmberg Siege, Final arc
+Night Raid
+This part is mostly scripted and requires minimal effort. Switch to Stealth set and prepare.
+
+From here on out Talmberg is completely empty, you can raid the blacksmith chest near you and basically all of talmberg with no consequences, thought there may be related bugs where the guards will randomly know of your crime.
+
+When ready speak to Robard (SAVE BEFORE BEGINNING).
+
+During the raid wait for everyone else to climb up the ladder.
+
+Then when given the objective move around the corner to your left from where you entered, knock out the guard at the battlement and then the one overlooking the stairs you may need to wait out their movements. Then move the bodies into the armory.
+
+From here just follow Hans throughout. When you reach the lodge (where you slept your first time in Talmberg), go inside and speak to any villager and then go back out and speak to Hans.
+
+Then everything goes wrong and you need to retreat carrying Hans.
+
+You can't fight so just move as much as you can until you reach where you came in, even if an enemy catches up just keep moving and do nothing else and you should escape with only your lives.
+
+The Siege (Optional objectives...........WHICH ARE NOT OPTIONAL FOR YOU)
+We are going to need to do all the optional objectives before we begin the Siege, while it may not seem to help this does in fact make the battle miles easier than without.
+
+Anyway start with talking to Robard and say you think Fayfar is uncertain, then do his other dialogue choices, Ask if he needs help to get his quest.
+
+Then speak to Fayfar himself and begin that side quest. We'll leave this one for a bit later.
+
+Next go to the Quarry camp and speak to Bernard, then to the Quartermaster.
+
+Finally go speak to Divish in his camp.
+
+With all of the quests collected we can get started.
+
+First make your way north of talmberg to the Herbalist, you can also find some hunting grounds for Roe nearby if you want to get the meat now.
+
+Speak to the Herbalist if your rep with her is over 70 you can have her make the potions but will need to fetch the ingredients which can be a huge pain. Luckily if you listened to my advice waaaay earlier in the guide and made 60 Cockeral potions you can just ask for the recipe and should have the potions stored away for this moment, so just get them from your horse or inn.
+
+The second method is also faster as she will take 2 days to brew the whole thing where as you can do it much faster especially with auto brew after learning both routine perks. Regardless you should have the 60 potions by now.
+
+Now nearby are spots to hunt deer and rabbit so hunt or save that for later, you can get the meat needed from 2 deer rather easily.
+
+Then if you did any quests in relation to Godwin go to Ushitz, if you didnt he won't come though you can try if you have a bard potion and raise your speech high enough otherwise don't bother.
+
+Then regardless of that outcome or at all go to Inn at the Glades and speak to Andrew, pass a speech check (12 is enough) or intimidate him to get him to provide beer.
+
+With that done ride back towards Talmberg and stop at the Charcoal burners the same ones from the Ginger arc, speak to the Spokeman and he will gladly help if the Ginger situation was handled properly i.e if he lived as the bandits were dealt with.
+
+Now return to Talmberg and hand in the Potions to Bernard and report about the Ale and Pitch to the Quartermaster.
+
+Also hand in the meat if you have all 200, if not go hunt it now, 2 Deer are enough for 200 meat. You can also loot some shops or use other means but hunting is faster.
+
+Next make your way west towards Rovna, stop at the house next to the abandoned cathedral to find Simon, the priest from In God's hands and A man of the cloth. Unlike Godwin he will opt to help regardless as long as you have completed the quests to make him leave his self imposed exile.
+
+Then go to the Sasau Monastery and speak to Nicodeamus, if you complete in God's hands to free up his work load he will agree to help as well.
+
+With this all the optional objectives are finished and we can begin the side quest Rock eater.
+
+Rockeater
+Go to the Custodian's house and speak to Urban outside, speak to him about Konrad and then to get past him, either pass a speech check or skill check for maintainance (i was at 15) or mention feyfar, regardless get the key to the house.
+
+Then go and speak to Konrad. Choose every dialogue option and after he has informed you of the situation with Karel, leave and check the map for the B objective (might be A just check the description), Karel will either be at his office nearby or at the Inn near the monastery.
+
+If he is in the office, save, sneak up and pickpocket him until you take his money, otherwise at the tavern while you can pick pocket him you can also win the money off him in dice (You just need 1 win even if you lose several times beforehand), that being said he uses 2 cheat die so only do this if you have a few of your own otherwise it will be annoying.
+
+Regardless once you have the money speak to him and bribe him in regards to Karel, he will need between 1300-2300 G.
+
+You will very likely already have the money but if for some odd reason you don't just loot the store chests of the armorer and weapon smiths in Sasau that should be 2k or more.
+
+Then go back to Konrad and he will be panicking over a would be assassin.
+
+Now save your game go out back in the garden let time pass till midnight.
+
+Then open the door to Custodians house, now just wait and around 1 Peychar will come by and go through the open door (if you dont open it he tries to lock pick unsuccessfully). Then when he goes inside follow him and watch the guard kill him.
+
+With that he's dead and you didn't kill him. Now report back to Konrad.
+
+Then go back to the Talmberg camp.
+
+The Siege begins
+Now just wait two days for the Trebushen to be built.
+
+After enough time passes after a conversation with Divish, be humble, and then go to the battleground to the north of the quarry camp.
+
+SAVE BEFORE YOU REACH IT.
+
+Now the first stage of the final battle begins.
+
+After the scenes and when the enemy passes, then let your allies defeat the enemy. Don't even bother engaging, just hold back and eventually the enemy will be beaten and after a while Divish will come in with back up.
+
+Then during the next scene you will need to move and join the troops fighting with Hanush, good news is this is even easier as your troops will annhilate the enemy.
+
+During the next segment follow your troops back to the camp.
+
+And defeat the enemies on the way, well by that i mean let your allies do it.
+
+Make it back to camp and defeat all the enemy soldiers in different groups, again let your allies do the work and just do the minor damage via punches.
+
+After all that go to the tent where Hanush and Divish are (along with Erik).
+
+Complete the dialogue but you don't need to succeed at the speech checks though.
+
+Then speak with Divish then go to the Trebushen and wait for it to load up and then take the first shot. Now wait two days.
+
+Speak to Robard, ask him if he needs help with something and the final optional objective of Siege will pop.
+
+You need to find 3 camps of escape bandits, to the east, west and north.
+
+They are all relatively small and easy enough to find, the north one is a larger area but the smoke on the map hints at the camp location the others can be found after wandering around the area.
+
+You do not need to fight, just find them and report back to Robard to complete Siege.
+
+Now SAVE.
+
+Talk to Robard as we enter the Final Invasion. And Final Battle.
+
+For the first stage run to the castle and climb the ladder be the first up there and occupy the enemies as you allies come, you can do this with a shield and getting into clinches.
+
+Alternatively you can remain above them and shoot arrows at them, useful way of delivering poison to them and make them easier to kill for your allies.
+
+The key to these fights will be keep as many allies alive as long as possible as you fight each group, you can shoot enemies with arrows and hope it doesn't kill them but it's always a bit of a risk, just in case focus on heavy armored enemies or use weaker arrows. Either way change to fists to support allies who are fighting.
+
+Bernard is immortal but he can be overwhelmed and staggered forever if left alone to fight.
+
+You can use potions to buff youself and make it easier to fight but ultimately it requires quite a bit of skill and luck to get through this one on merciful.
+
+One method that i found to work is to equip my best sword with poison and fight normally with the soldiers, this distracts enemies and keeps the others alive, i mainly used stabs and perfect guards doing minimal damage and focused on keeping them occupied or dealing tiny damage, if i see blood i either go defensive or change targets, eventually bernard and the others will kill them all for you be sure to keep checking statistics.
+
+Another strategy here is to just use fists when approaching the 2nd and 3rd groups to distract them earlier, maintaining the use of your fists throughout is somewhat easy but there is the survival aspect so bring healing potions and know when to retreat heal and come back.
+
+There are 3 groups on the battlements, the first 2 are easy but the last one can be very hard depending on how many allies are left which is why my above method is best as you lost very few or barely any allies and can defeat this group with allies to spare.
+
+The last group is the hardest but can be overwhelmed if you manage to keep the enemy off your allies long enough in all 3 fights.
+
+Then you will move to the courtyard battle which once you join should resolve rather quickly without you needing to do much though you should still do your part and punch some enemies.
+
+As an aside if you Knock out an enemy steal their loot run away and drop it and return, this will ensure when they get up they die quickly.
+
+If all else fails and Bernard is alone against the last group use poison/bane arrows on the armored enemies and go hide. The fight will eventually end you just need to hang tight till it does.
+
+This will take quite a few tries, took me about a days worth to finally get the results I wanted.
+
+Frankly this is the fight that makes this merciful hardcore run difficult.
+
+Ultimately it will come down to prep, skill and luck.
+
+Once this hellishly unfair fight is over check your statistics one last time to make sure no one was killed and then follow Hans. SAVE HERE.
+
+Skip the scenes and credits (be careful with this there are bugs which occasionally freeze the game during the scenes or when trying to skip them and they are completely random.
+
+Now during the epilogue just go see the lords in the upper castle.
+
+Watch the scenes and follow Hans to the end of the game.
+
+Thank you for reading and I hope this helped someone.
+
+Walkthrough
+DLC Arc Wrap up (Hans Manadatory)
+Hans DLC
+If you are one of the unfortunate souls to have gotten the Hans DLC before beating the game, you will be unable to complete the game until you beat it.
+
+If you are aiming for all the trophies go get some Saviour Schnapps as there are multiple choices in this segment which will get trophies but would require you to replay to get both.
+
+The Trigger is the meeting at the camp near Neuhof during the Epilogue.
+
+Speak to him and he will inform you of his latest horribly timed idea/plan/scheme.
+
+Regardless you need to find that Necklace, make your way to Ledetchko and speak to the Ledetchko player and ask about the necklace. If you haven't already pickpocket his cheat dice you will need them.
+
+Then after speaking him go to Sasau.
+
+While you are in town you need to do a pre requisite quest for later, speak to the Charlatan in the square.
+
+You need to agree to be his apprentice to begin miracles while you wait quest.
+
+Once you ask about each of the things he needs, go to the Gambler at the tavern, (in town) and pickpocket his cats paw, then go to the monastery and climb the scaffolding near the main church door and shoot the branch from the top off and go down and pick it up.
+
+Then go and find Procopius near the building near the monastery likely in the farm area wearing red.
+
+Speak to him and uset the first aid check to get him to go to the blacksmith to pull out his tooth.
+
+Follow him there and speak to him everytime he stops and procrastinates.
+
+Then return to the Charlatan, then he wants a burial shroud, go speak to any townperson in Sasau then go to the Sasau monastery during the day, speak to Peter say you are his cousin from Vlashim and say his mother is named lucy. Then when he leaves you be loot the shroud from the body.
+
+Return to the Charlatan and follow him to his home.
+
+Then speak to him about the shroud, then a mob shows up and he runs off.
+
+Go out and either beat them up (fists) use a speech check to get them to leave, run or just wait inside till they leave. We're now done with the quest and can move on.
+
+Now go to the bridge mentioned by the ledetchko player, just before it and north of it is the camp but the one there is already dead.
+
+Speak to the man who appears and go through all dialogue before agreeing to help.
+
+Then inspect the scene of the murder, the body and camp and the fire place, you will find a scorched map.
+
+The map shows the location of the bandit camp so go there next.
+
+It may take a bit to find after the opening cutscene swap to the Charisma set so your look the part and when speaking to the guard say you came from Slavy.
+
+Save when inside the camp.
+
+Now first go to the main building find the back corridor (area where you will be trespassing, open the door in the back, knock out the guard and open the very hard chest and take the necklace. This will get you a trophy.
+
+If you can get away without anyone else seeing or attacking you great, now we do the dice tournament.
+
+First we make our own lives easier. We are going to steal the cheating die off of all the named dice players. Your going to need to be careful and wait for them to move some place where you can pickpocked them safely.
+
+Start with Noggin, he has a Biased Die and a Devil Die, take the Devil die and leave the Biased one, or take both. Next is Berta, steal his three die which are Lu, Ci and Fer.
+
+Then Maldota, this is the guy who took Alphonse's dice and killed him, speak to him after you pickpocket his 6 die including a devil die.
+
+Finally the last Pechuna, has a shrinking die, devil die and odd die.
+
+Thus you can begin playing Dice feel free to use whatever cheat dice you want to trounce the enemy. I used the Alphonse's devil die and 2 normal devil die and Lu, ci and fer. It was VERY EFFECTIVE, especially when the other players lost their own cheat die.
+Alternatively you can use other cheat die or all of Alphonse's die.
+
+Don't get cocky though, bad luck may still visit you.
+
+If they challenge you to duel ignore their provocations we don't want to kill anyone.
+
+Go talk to Blaha, otherwise reload and then talk to him.
+
+Prepare your chest die and speak to Blaha, you can use a Charisma check to skip the need to wager.
+
+Unlike normal you need to win 6000 points after you win you get a key to the chest you robbed before.
+
+Well if you have the necklace and have beaten all of the players we're done here, you can stop by Anslem's camp and tell him Maldota is the killer use whatever reasoning you want.
+
+Then return to Hans, he will likely have gone back to Rattay.
+
+Now you need to put the Necklace and letter into Karolina's chest. She is the daughter of the Rattay Butcher and lives. The place is well guarded during the day so make your move after midnight. Switch to stealth equipment and break into the building through any entrance, then go to Karolina's room, (use the objective marker) and place the items in the chest.
+
+Then wait till morning and speak to Hans. He will send you to the Musk of Infinite Allure..........oh boy. Save here.
+
+Revenant of Ledetchko
+Anyway go to Ledetchko and the Charlatan can be found near the tavern. Speak to him and ask about the Musk of Infinite Allure.
+
+He will offer a price for it DO NOT TAKE IT, he will then suggest doing another favor for him. Agree to do it.
+
+Now go to the hill west of the town and dig up the grave. Extract the skeleton bones. Find the Gossip and save just before talking to her.
+
+Once done talk to the Charlatan, then when the topic of the remains come up offer to bury them and Rattay will be brought up.
+
+Ride back there and bury the bones in the graveyard next to the church.
+
+Now Reload and speak to the Gossip again, repeat the process and talk to the Charlatan again, this time don't go to Rattay but talk to the Gossip again.
+
+Pass a Speech check and she will explain the cause of Lev's death. Afterwards go to the 3 statues west of Ledetchko and bury his bones there.
+
+Doing both of the above will get you the related trophies. Now to terrorize the locals.
+
+First go to the Herbalist north of town, at the bench put in Wine, 1 Poppy, 1 St. John's wart and 1 Thistle. You can get the 3 ingredients from the Herbalist easily.
+
+Add Wine to Cauldron, then grind all 3 ingredients in 1 go and then add them.
+
+Now boil for 1 turn and let it cool and done.
+
+Return to town and wait till night falls.
+
+Go to the baths and place the blood in the tub in the furthest white tent near the entrance.
+
+Then sneak into some homes and pick pocket 5 rosaries, save before hand. The Inn is a good place to do this as there are more than 5 villagers sleeping here just be aware one of the villagers is quick to wake up. You may want to save an extra time after you have 2 or 3 rosaries to avoid needing to try again from the start.
+
+Next go to the butcher, outside the house find some meat hanging, this is the chicken you need to replace, then go inside and find the lamb meat hanging open the storage room to find Roe meat hanging as well.
+
+You need 25 lamb, 50 roe and 4 chicken. You can lockpick the store chest and steal the lamb and chicken but the roe needs to be gotten some other way, the fastest being hunting.
+
+Wait until sunrise and go hunt.
+
+Once you have the meat we need to wait for it to rot (go under 30 freshness) this could take a bit so do the other objectives.
+
+Now go to the Ledetchko trader and buy charcoal you need about 6. Go to chicken coops and rob them of the eggs and leave the same number of charcoal behind.
+
+The first coop is next the trader building, the 2nd is next to the Bailiff building across the street from the trader (the coop is higher than normal but look for where the chickens are).
+
+The last one is next to the gossip's house. Once you're done hold on to the eggs.
+
+Go to the Grocer and speak to him, this will trigger a hidden objective. Now just wait for the eggs to rot like the meat.
+
+Go speak to the Bailiff in the mean time. Talk to him about the revenant and he will go on about itenerants. Ask him for the details and agree to persuade them, then go to their camp south of town and north of the woodcutters.
+
+Speak to the Derelect, and during the choice, ask him to help with the hauntings, you can pay him or pass a speech check in exchange for this.
+
+Either way they'll agree to help as long as you ask them. Report back to the Bailiff.
+
+Once again wait till nightfall. By now the meat should be rotten (red numbers) if it isn't just wait it out until the next night.
+
+Then go replace the meat hanging outside the butcher's house, in the first main room and the storage room. You will have to wait longer for the eggs to rot though.
+
+When they do go at night and throw them down the well near the house at the baths.
+
+With this we have done all the optional objectives we could have done in a merciless run (assuming Fitz and matthew are no longer in town).
+
+Wait another day to be sure.
+
+Now that we're done go speak to the Charlatan. Best to make a save here in case you missed something or didn't cause enough mischief, be sure its a separate save from your last one so you have more than one foothold.
+
+The Charlatan will suggest finding a dog with a certain kind of bark, go west of the baths and find a garden with rooted veggies and marigolds nearby and you will find the dog behind the fence, you will know you have the right one due to the abnormal howl and barks.
+
+Press X to "Use" him several times until Henry learns the bark.
+
+Now head back to Charlatan and he will come up with the next step.
+
+You can go practice shooting the oil lamp if you want but its not needed.
+
+Now go speak to Fearless Felix, provoke him into spending the night next to the grave, pass a speech check and finally give him some alcohol.
+
+Then you will immediately move to the night of so save after the scene. You ABSOLUTELY need Nighthawk potion to move around easily at night.
+
+Shooting down the lamp can be very tricky considering the situation but its doable you just need the right position, one of the guys will pop up to take a look around so don't let them see you.
+
+Once the lamp is down just wander near the camp (when the private area sign is active use the call button the one you normally use to call the horse and you will make sounds, you need to do this about 3-4 times to make the 2nd guy run.
+
+The charlatan handles the last guy, speak to him and then go see him in the morning the next day. He will give you your rewards and if you went the extra mile to scare them you get an extra reward and he will comment on you going overboard.
+
+This will get the trophy to pop as well.
+
+Now back on track with Hans' horny endeavors, i mean amorous adventures.
+
+Speak to Hans and he will give you some poems to memorize.........oh boy.
+
+Wait a few hours, then go see Hans. Follow the steps below to get the Wingman trophy. Save before hand and take a Bard potion.
+
+When he asks about his appearance admit he doesn't look the best.
+
+Then do the speech check.
+
+Follow him to the Church. Then hide recite the following:
+
+Gentle night...
+And now my heart in sorrow dwells...
+Ah Lord, Let me not wait in vein...
+Blame the French.
+Then with the butcher do the speech checks. When you run out just start singing over and over until he leaves. Wingman should now pop.
+
+Now wait till morning and speak to Hans, and as expect he is about as noble about romance as a stray dog.
+
+With this we are done with this pain in the butt of a questline and can finally end the game...........also Hans gives you the love letter he gave to Karolina which is probably the worst thing anyone could have written to a woman, its a good thing she cant read.
+
+Now hans will magically change into armor and on your way out a scene will play which ends with Hanush screaming about having Hans balls on a platter.
+
+Hans will now slowly make his way back to that camp near Neuhof, so just wait until he does and then go speak to him and finally we end this game.
+
+Below you will find stuff about the other DLC but you can do them after saving and doing the epilogue so you don't need to worry about merciful again.
+
+Band of Bastards DLC
+Speak to Radzig to begin this DLC.
+
+Then after exhausting all of them dialogue then go to the encampment just a bit north of Peshek's place.
+
+Equip armor before you enter and you will be tested by fighitng one of the men, you won't end up killing them but it's needed regardless bring some kits to do repairs later.
+
+The fight itself is a classic one on one duel it can last a while as the opponent is well armed (especially on hardcore) that being said, good perfect blocking and well executed strikes are good enough to win, just ware him down while avoiding being comboed and you should eventually beat him.
+
+Ring of idiots (I mean Bacchus)
+Now you can talk to the band and ask about them or start the first patrol. But first we have a side quest to do for 2 trophies.
+
+Speak to the Jakey to begin the Ring of Bacchus quest. You will want to save before you pickpocket anyone in this quest.
+
+Then speak to the Stone. He wants you to steal the ring from Dangler. Sneak up behind him and pickpocket him be sure to do this when he isn't around the others.
+
+He'll give you a book in return, spend a few hours reading to pass the time and then speak to Stephan Fletchling.
+
+He will want the same thing for you to take the ring from the Stone and bring it to him. He offers to use a potion to do it but skip that.
+
+Find an opening, SAVE then pickpocket the Stone.
+
+Before you hand over the ring go to your own bed in the camp and sleep. Sleep for as long as possible and when you wake someone will have stolen the ring and you will get the trophy.
+
+Now reload and steal the ring from the stone and give it to Stephan. Wait another few hours and then speak to Jan Bearman.
+
+Stephan hid the ring in a nest on a dead tree north west ish of the camp, follow the path coming from the east which you followed to get here and then you should see the tree on its side, shoot down the nest with bow and arrow and then collect the ring.
+
+Bring it to Jan. Then go wait a few hours or read or whatever. Then speak to Petr, he wants the ring so well you know the drill.
+
+Get the ring from Jan and give it to Petr. As before wait a few more hours.
+
+Now Kuno wants the ring back since well yeah this is ridiculous.
+
+Go speak to Petr and offer to play him in Dice for it, use your cheat die and win the ring back easily.
+
+I just used about 4 devil die and some shrinking die. Petr has no cheat die so its fairly easy to win. Then return to the ring to Kuno.
+
+You'll get a book and the trophy for your trouble.
+
+Now that we're done with the side stuff go speak to Kuno to begin patrolling. Save before hand.
+
+He'll be rather annoyed that you kept them waiting but who cares.
+
+Bad Blood
+You will faster travel to the next location.
+
+Follow along until you see smoke at a farm, then ride ahead of them and arrive at the farm, inspect the corpses and surrounding and enter the buildings as well.
+
+In one you will find a note and a shield, collect them and show it to Kuno.
+
+Kuno will tell you to go back to Radzig to report. Ignore this order tell him you will track the raiders.
+
+Find Stephan and speak to him about tracks. Go east or south east and find an abandoned damaged building where the quest marked area is.
+
+You will find a dead horse inspect it and go further into the forest. Turn left a bit and go straight and you will find blood on a tree and near it some apples on the ground, inspect it and proceed (you can take some if your hungry). Turn a bit more left and go straight following a vague path between trees, look up to the left to see a cloth caught on the branches and inspect it.
+
+Follow the path to find bloody clothes on the ground, inspect it and proceed. Continue straight to find a barrel and inspect it and then just follow the bloody trails, find puddles of blood on the ground and blood on trees to guide you to a clearing and you will see the camp in a clearing near a Deer hunting ground.
+
+Now if you are on Merciful and Hardcore best to retreat and report to Kuno, otherwise feel free to raid them yourself. You will get the Tracker trophy as soon as you find the camp.
+
+Tell Kuno there are 10 men and then follow them back to the camp, equip your own armor and avoid combat if you want merciful.
+
+The band will easily defeat the bandits...........well except Jakey may end up knocked out but not dead.
+
+Now speak to Kuno (feel free to loot the bandits) and then go report to Radzig in Rattay.
+
+You can ask him about the stuff regarding Zoul as well.
+
+Now go back to Kuno at the camp (the one north of Peshek's).
+
+Take a bard potion when you regain control, also use nighthawk as night will fall. SAVE HERE.
+
+Uninvited Guests
+Speak to Kuno to begin the 2nd Patrol, when it comes up unfortunately this band of bastards is perfectly willing to let the girls suffer for a little while if it means that they have a better chance at killing the enemy later.
+
+Well Henry won't stand for it use the Speech check to convince them to protect the Fiefdom and its people. When you succeed you will get the Chivalrous soul Trophy.
+
+SAVE HERE (different slot than the last)
+
+There is one big problem though.........if you do it this way on hardcore there is a good chance Kuno will die in battle unlike the last fight your allies aren't immortal, and this will cause the entire DLC quest to fail.
+
+To put it bluntly you either reload and don't speak out to their plan or you ensure Kuno and his men dont die which will be very difficult.
+
+What this essentially requires is you have to treat it like the siege event but by the same cigar your allies aren't immortal it's not just Kuno who can't be allow to be killed as this isn't the final major battle and having everyone alive for it will be ideal or rather make the fight less impossible on hardcore.
+
+That is if you do this mission normally, there seems to be a bug which alters how the fight occurs. If you follow Kuno's men or take the long way (i.e the path) to the mill you will be attacked by a hoard of enemies who will quickly overwhelm you.
+
+But if you get on your horse and ignore Kuno's people and rush the camp arrive and dismount near it so the horse isn't caught up in the fighting, then get close enough for the fighting to begin, Kuno's men will warp into the Mill and already be fighting many separated groups of enemies making them much easier to kill.
+
+I also recommend dousing your sword in Dollmaker to drastically lower enemy stats with a good stab and then just wander the battlefield stabing any enemy once.
+
+If on merciful and still dumb enough not to give up this is your best bet of clearing this on hardcore without killing.
+
+Again as this SEEMS to be a bug it may help to reload once to the save of after the speech check.
+
+With this method I managed to get out of this with everyone alive somehow.
+
+After that you can interact with the band, Jan wants to fight you and you can bet some money, its just a fist fight so you can win pretty easily if your used to it.
+
+And then you can play dice with Stephan for some of his loot. He has some cheat die so use 6 of yours. You can keep playing him for his loot your not limited to 1.
+
+A Tight spot
+After enough time passes the quest completes. And you will required to meet Kuno at the usual camp.
+
+We will now begin the 3rd Patrol, speak to Kuno to begin. Save before talking to him though.
+
+Like the previous one you will enter a battle this time too so make the same prep, i.e armor, weapons with dollmaker, potion buffs.
+
+Once the scene ends a battle will begin, your goal is to escape alive, your allies can't die permanently but can be knocked out for a bit but just like before Kuno can permanently die, if he isn't able to survive then its quest failure.
+
+Luckily unlike before your not so greatly outnumbers at the start. When the battle begins make your way to the bank, stab enemies with Doll maker imbued sword to get weaken them for you allies.
+
+Focus on supporting mainly Kuno. Finally if the enemy your fighting is reduced switch to fists to knock them out faster, assuming you want merciful.
+
+Anyway follow the band until you escape the battle, stick close to Kuno and focus on supporting only him during the fighting as other allies will just be knocked out Kuno can die if you are unlucky.
+
+Lend ample support until the enemy is killed by Kuno and the others and until you retreat begins in earnest (swords disappear), also don't worry if you notice anyone missing on the way their probably out cold somewhere and will come back on their own.
+
+Once you have escaped speak to Kuno. He will declare Jakey a traitor and then order everyone else to split up and escape (which because game design nobody actually does, except you.
+
+Make your way back to the camp and if you get there before everyone else wait for a few hours. I should also note that from here on its impossible to begin the Ring of Bacchus quest though it is still possible to complete it. But thats why we did it at the start.
+
+Anyway speak to Kuno for the next quest.
+
+Thirty Pieces
+No patrol just you hunting Jakey.
+
+Go to the Inn at the Glades and speak to Andrew about Jakey then go to the forest south of the inn (marked area on map), speak to the man outside the northern edge, ask about his daughter and Jakey and then agree to help him find his daughter, you can also pass a Charisma check to get the money up front.
+
+Anyway he will point you in the direction they went (go through the shrubs to find the scarf). SAVE HERE we have two trophies to get with wildly different conditions.
+
+Now continue and somewhere in the middle of the area is a campsite where Jakey is tied up like a present for you.
+
+Or you wont cuz there is a bug where he is invisible, you can still talk to him but this causes the Torturer trophy to bug out so before talking to him save and reload until he is visible. Or leave go to the inn sleep, save, reload and return.
+
+Now we have two trophies one requires being amiable and the other requires treating him like yesterdays garbage.
+
+Let's start with the meaner one, talk to him and refuse to untie him, leave him there to rot for 24 hours.
+
+Just stand there and wait for 24 hours (that ought to scare the life out of anyone) and then speak to him again when you do the Torturer trophy will pop.
+
+Now reload and speak to him again this time be more amiable, and untie him, do not do the speech check though, just untie him asap, he will give the same info, and then just let him go without trying to kill or jail him.
+
+He will then impart an extra piece of info about Hagen and Kuno, which can make things much more dicey, you will now get the Pinky Promise trophy.
+
+A Mercenary's honour
+Return to Kuno, SAVE and report what happened, you can tell the truth or lie regardless, if you got that extra info Henry will confront Kuno about it just in case.
+
+Immediately after you will confront Hagen, and unfortunately warning or no Kuno is being swayed. You have a few options, pay him more, tell him to go or remind him of your warning.
+
+But or the final trophy you need to use the Speech check to remind him of his honur. Immediately after you will enter battle against Hagen's army.
+
+The fight will be VERY HARD on Hardcore and when going for merciful, MASH the start button before it begins and save.
+
+Drink some potions make sure you have dollmaker on your sword and stab any enemy you can avoid killing though, keep at least Kuno alive.
+
+If you play your cards right the fight should end easily if you managed to stab everyone with dollmaker making them easier for allies to kill. Then you can loot the enemy, though be careful not to loot the one with the money Kuno wanted, there seems to be a bug that causes you to be attacked by your allies if you try it.
+
+Also I should add that unlike all previous quests, no one is immortal for this one and they can die, Kuno included, however this won't void the quest if you defeat all the enemies. It does slightly change the dialogue when you report to Radzig after the fact. Furthermore if you were only doing this quest line for trophies you can reload the previous save you made before you reported to Kuno about Jakey and never complete it.
+
+Technically your only rewards aside from loot is 800 Groschen and skill exp not really worth it if you are having too hard a time.
+
+You can loot 6k G from one merc (again be careful) and the Zoul armor set from Hagan, the leg plates are better than what you currently have so go for it.
+
+Though whether this is an actual bug or programmed i do not know, just be careful when looting then return to Rattay and report to Radzig.
+
+You can choose to mention the betrayal or not it doesn't matter much. Your reward MAY depend on number of survivors, im not sure.
+
+Once you have reported the this DLC line is done.
+
+While it is doable without killing and in hardcore just be ready to have a hard time without dollmaker and potions, hell even with them if you are unlucky.
+
+Tournament DLC
+I mean this one is simple as heck just win enough times to get the armor for all parts and win 10 times it will require practice and high stats and skill nothing more.
+
+A Woman's Lot
+I will make a separate guide for that one as the whole thing requires a ton of early set up and there are trophies that are easily missed and otherwise impossible on a merciful/virgin run or if your drinking skill is too high.
+
+In short you need an additional playthrough. I will make a separate guide for this, check the gamefaws guide section for this game for it.

@@ -72,15 +72,63 @@ def build_movie_candidates(data_dir, min_duration=20, before_buffer=5, after_buf
             "final_score": round(audio_score + 20 - (motion_score * 0.2), 2)
         })
 
-    # strongest first
-    candidates = sorted(candidates, key=lambda x: x["final_score"], reverse=True)
+    # merge into scenes
+    scenes = merge_movie_candidates(candidates)
 
-    # keep top 10 for now
-    candidates = candidates[:10]
+    scenes = [
+    s for s in scenes
+    if s["duration"] >= 25 and s["motion_score"] < 220]
+
+
+    # optional: keep top scenes by duration or score
+    scenes = sorted(scenes, key=lambda x: x["start"])[:10]
 
     output_path = os.path.join(data_dir, "movie_candidates.json")
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(candidates, f, indent=4)
 
-    print(f"Movie candidates saved: {output_path}")
-    return candidates
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(scenes, f, indent=4)
+
+    print(f"Movie scenes saved: {output_path}")
+    return scenes
+
+
+def merge_movie_candidates(candidates, gap_threshold=20, pre_buffer=8, post_buffer=8):
+    if not candidates:
+        return []
+
+    # sort by start time
+    candidates = sorted(candidates, key=lambda x: x["start"])
+
+    merged = []
+    current = candidates[0].copy()
+
+    for nxt in candidates[1:]:
+        gap = nxt["start"] - current["end"]
+
+        if gap <= gap_threshold:
+            # merge
+            current["end"] = max(current["end"], nxt["end"])
+            current["audio_score"] += nxt.get("audio_score", 0)
+            current["motion_score"] += nxt.get("motion_score", 0)
+        else:
+            merged.append(current)
+            current = nxt.copy()
+
+    merged.append(current)
+
+    # apply buffers
+    final_scenes = []
+    for m in merged:
+        start = max(0, m["start"] - pre_buffer)
+        end = m["end"] + post_buffer
+
+        final_scenes.append({
+            "start": int(start),
+            "end": int(end),
+            "type": "movie_scene",
+            "audio_score": round(m.get("audio_score", 0), 2),
+            "motion_score": round(m.get("motion_score", 0), 2),
+            "duration": int(end - start)
+        })
+
+    return final_scenes
