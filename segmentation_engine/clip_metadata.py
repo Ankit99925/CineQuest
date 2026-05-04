@@ -42,7 +42,18 @@ def build_clip_metadata(data_dir, clips_dir, mode):
     for i, item in enumerate(candidates):
         start = item.get("start")
         end = item.get("end")
-        transcript_text = get_transcript_text(transcript, start, end)
+        subtitle_text = item.get("subtitle_text") or item.get("transcript_text") or ""
+        whisper_text = get_transcript_text(transcript, start, end)
+
+        combined_parts = []
+
+        if subtitle_text:
+            combined_parts.append(f"[Subtitle OCR] {subtitle_text}")
+
+        if whisper_text:
+            combined_parts.append(f"[Whisper] {whisper_text}")
+
+        combined_text = "\n".join(combined_parts).strip()
 
         metadata.append({
             "mode": mode,
@@ -61,7 +72,11 @@ def build_clip_metadata(data_dir, clips_dir, mode):
             "ai_score": None,
             "ai_reason": None,
             "label": None,
-            "transcript_text": transcript_text
+            "transcript_text": combined_text,
+            "subtitle_text": subtitle_text,
+            "whisper_text": whisper_text,
+            "text_source": item.get("text_source", "mixed"),
+            "window_sources": item.get("window_sources", []),
         })
 
     output_path = os.path.join(data_dir, f"{mode}_metadata.json")
