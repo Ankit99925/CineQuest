@@ -1,164 +1,208 @@
 import json
 import os
+import subprocess
 
 
-def load_json(path):
+def load_json(path, default=None):
     if not os.path.exists(path):
-        return []
+        return default if default is not None else []
+
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 
 
-def load_guide_text(guide_path):
-    if guide_path is None or not os.path.exists(guide_path):
-        raise ValueError("Movie/Story mode requires a guide file.")
+def save_json(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=4, ensure_ascii=False)
 
-    with open(guide_path, "r", encoding="utf-8") as f:
+
+def load_guide_text(guide_path):
+    if not guide_path:
+        return ""
+
+    if not os.path.exists(guide_path):
+        return ""
+
+    with open(guide_path, "r", encoding="utf-8", errors="ignore") as f:
         return f.read()
 
 
-def clean_text(text):
-    return " ".join((text or "").split()).strip()
-
-
-def is_bad_repeated_line(text):
-    text = clean_text(text).lower()
-
-    bad_repeats = [
-        "bye",
-        "i'm sorry",
-        "i'm not going to let you down",
+def get_video_duration(video_path):
+    cmd = [
+        "ffprobe",
+        "-v", "error",
+        "-show_entries", "format=duration",
+        "-of", "default=noprint_wrappers=1:nokey=1",
+        video_path,
     ]
 
-    return text in bad_repeats
+    result = subprocess.run(cmd, capture_output=True, text=True, check=False)
+
+    try:
+        return float(result.stdout.strip())
+    except Exception:
+        return None
 
 
-def build_movie_windows(
-    data_dir,
-    guide_path,
-    target_window_count=30,
-    min_window=25,
-    max_window=60,
-    gap_threshold=8,
-    pre_buffer=4,
-    post_buffer=6,
+def get_text_in_range(items, start, end, key="text"):
+    texts = []
+
+    for item in items:
+        item_start = float(item.get("start", 0))
+        item_end = float(item.get("end", item_start))
+
+        # overlap check
+        if item_end >= start and item_start <= end:
+            text = (item.get(key) or "").strip()
+            if text:
+                texts.append(text)
+
+    return " ".join(texts).strip()
+
+
+def has_items_in_range(items, start, end):
+    for item in items:
+        item_start = float(item.get("start", 0))
+        item_end = float(item.get("end", item_start))
+
+        if item_end >= start and item_start <= end:
+            return True
+
+    return False
+
+
+def make_combined_text(subtitle_text, whisper_text):
+    parts = []
+
+    if subtitle_text:
+        parts.append(f"[Subtitle OCR] {subtitle_text}")
+
+    if whisper_text:
+        parts.append(f"[Whisper] {whisper_text}")
+
+    return "\n".join(parts).strip()
+
+
+def build_mixed_timeline_windows(
+    subtitle_items,
+    transcript_items,
+    duration,
+    window_size=45,
+    step=30,
 ):
     """
-    Builds broad transcript-based movie/story windows.
+    Universal Movie Mode windowing.
 
-    This replaces rule-based movie_candidates generation.
-    It does NOT decide final clips.
-    It only creates broad options for AI to judge.
+    Every part of the video gets covered by broad visual safety windows.
+    Subtitle OCR and Whisper are attached as evidence, not used as the only trigger.
     """
-
-    transcript_path = os.path.join(data_dir, "transcript.json")
-    output_path = os.path.join(data_dir, "movie_windows.json")
-
-    transcript = load_json(transcript_path)
-    guide_text = load_guide_text(guide_path)
-
-    if not transcript:
-        raise ValueError("No transcript.json found. Run Whisper before building movie windows.")
-
-    cleaned_segments = []
-
-    for seg in transcript:
-        text = clean_text(seg.get("text", ""))
-
-        if not text:
-            continue
-
-        if is_bad_repeated_line(text):
-            continue
-
-        cleaned_segments.append({
-            "start": float(seg["start"]),
-            "end": float(seg["end"]),
-            "text": text
-        })
-
     windows = []
-    current = None
 
-    for seg in cleaned_segments:
-        if current is None:
-            current = {
-                "start": seg["start"],
-                "end": seg["end"],
-                "texts": [seg["text"]],
-            }
-            continue
+    if not duration:
+        # fallback if duration unavailable
+        max_end = 0
 
-        gap = seg["start"] - current["end"]
-        duration = current["end"] - current["start"]
+        for item in subtitle_items + transcript_items:
+            max_end = max(max_end, float(item.get("end", item.get("start", 0))))
 
-        should_continue = (
-            gap <= gap_threshold
-            and duration <= max_window
-        )
+        duration = max_end
 
-        if should_continue:
-            current["end"] = seg["end"]
-            current["texts"].append(seg["text"])
-        else:
-            windows.append(current)
-            current = {
-                "start": seg["start"],
-                "end": seg["end"],
-                "texts": [seg["text"]],
-            }
+    t = 0.0
+    index = 0
 
-    if current:
-        windows.append(current)
+    while t < duration:
+        start = round(t, 2)
+        end = round(min(t + window_size, duration), 2)
 
-    final_windows = []
+        subtitle_text = get_text_in_range(subtitle_items, start, end)
+        whisper_text = get_text_in_range(transcript_items, start, end)
+        transcript_text = make_combined_text(subtitle_text, whisper_text)
 
-    for i, win in enumerate(windows):
-        start = max(0, int(win["start"] - pre_buffer))
-        end = int(win["end"] + post_buffer)
+        window_sources = ["visual_safety"]
 
-        if end - start < min_window:
-            end = start + min_window
+        if subtitle_text:
+            window_sources.append("subtitle_ocr")
 
-        transcript_text = clean_text(" ".join(win["texts"]))
+        if whisper_text:
+            window_sources.append("whisper")
 
-        final_windows.append({
+        windows.append({
+            "window_index": index,
             "start": start,
             "end": end,
-            "duration": end - start,
+            "duration": round(end - start, 2),
             "type": "movie_window",
-            "reason": "transcript_story_window",
-            "text": "",
+            "reason": "mixed_timeline_window",
+            "window_sources": window_sources,
+            "text_source": "mixed",
+            "subtitle_text": subtitle_text,
+            "whisper_text": whisper_text,
             "transcript_text": transcript_text,
+            "text": transcript_text,
             "guide_required": True,
             "guide_context_available": True,
-            "window_index": i,
             "audio_score": 0,
             "motion_score": 0,
             "final_score": 0,
         })
 
-    # If too many windows, keep chronological but sample evenly.
-    if len(final_windows) > target_window_count:
-        step = len(final_windows) / target_window_count
-        sampled = []
-        used = set()
+        t += step
+        index += 1
 
-        for i in range(target_window_count):
-            idx = int(i * step)
-            if idx not in used and idx < len(final_windows):
-                sampled.append(final_windows[idx])
-                used.add(idx)
+    return windows
 
-        final_windows = sampled
 
-    # Always chronological for movie/story mode
-    final_windows = sorted(final_windows, key=lambda x: x["start"])
+def build_movie_windows(
+    data_dir,
+    guide_path,
+    video_path=None,
+    window_size=45,
+    step=30,
+):
+    subtitle_path = os.path.join(data_dir, "subtitle_timeline.json")
+    transcript_path = os.path.join(data_dir, "transcript.json")
+    output_path = os.path.join(data_dir, "movie_windows.json")
 
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(final_windows, f, indent=4, ensure_ascii=False)
+    subtitle_items = load_json(subtitle_path, [])
+    transcript_items = load_json(transcript_path, [])
+
+    guide_text = load_guide_text(guide_path)
+
+    duration = None
+
+    if video_path:
+        duration = get_video_duration(video_path)
+
+    if duration is None:
+        duration = 0
+
+        for item in subtitle_items + transcript_items:
+            duration = max(duration, float(item.get("end", item.get("start", 0))))
+
+    if not subtitle_items:
+        print("No subtitle_timeline.json data found. Using visual safety + Whisper evidence.")
+
+    if not transcript_items:
+        print("No transcript.json data found. Using visual safety + subtitle OCR evidence.")
+
+    print("Building mixed Movie Mode windows.")
+    print(f"Video duration used: {round(duration, 2)}s")
+    print(f"Subtitle OCR items: {len(subtitle_items)}")
+    print(f"Whisper transcript items: {len(transcript_items)}")
+    print(f"Window size: {window_size}s")
+    print(f"Step: {step}s")
+
+    windows = build_mixed_timeline_windows(
+        subtitle_items=subtitle_items,
+        transcript_items=transcript_items,
+        duration=duration,
+        window_size=window_size,
+        step=step,
+    )
+
+    save_json(output_path, windows)
 
     print(f"Movie windows saved: {output_path}")
-    print(f"Movie windows generated: {len(final_windows)}")
+    print(f"Movie windows generated: {len(windows)}")
 
-    return final_windows
+    return windows

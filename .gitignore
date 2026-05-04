@@ -5,3 +5,15 @@ data/
 venv/
 __pycache__/
 *.pyc
+*.bak
+*.backup
+*Zone.Identifier*
+backups/
+archive/
+segmentation_engine_backup_before_datadir/
+vod_chunks/
+structure.txt
+*.png
+*GameFAQs*.txt
+models/*.joblib
+models/*_report.json

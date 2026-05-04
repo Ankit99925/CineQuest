@@ -122,6 +122,18 @@ VISUAL RULES:
 - If visual_context.window_visual_type is black_fade_loading and the transcript is weak, vague, or short, reject it as a standalone clip.
 - Keep black/fade/loading only when it clearly bridges two strong story/cutscene windows.
 - Do not keep a black/fade/loading window by itself just because it may be a transition.
+- Do NOT keep a window only because subtitles/dialogue exist.
+- Reject walk-and-talk gameplay unless it is clearly a directed story scene or major character interaction.
+- Dialogue during normal player-controlled walking, exploration, navigation, combat, tutorial, or objective movement is usually Walkthrough Mode, not Movie Mode.
+- For Movie Mode, prefer cinematic scenes, cutscenes, locked-camera dialogue, major character conversations, and story transitions.
+- If visual context says gameplay/walking and the text is casual/objective/progression dialogue, reject or score low.
+- Dialogue alone is NOT enough for Movie Mode.
+- Reject normal walking/exploration gameplay even if subtitles/dialogue exist.
+- Reject walk-and-talk gameplay unless it is clearly a directed story scene, cutscene, locked-camera dialogue, or major character interaction.
+- If visual context says gameplay/walking/navigation and the text is casual/objective/progression dialogue, score low.
+- Walking gameplay with dialogue usually belongs to Walkthrough Mode, not Movie Mode.
+- Movie Mode should prioritize cinematic cutscenes, story transitions, locked-camera dialogue, major character conversations, and guide-relevant story scenes.
+
 Return ONLY valid JSON:
 {{
   "keep": true,
@@ -191,6 +203,7 @@ def score_metadata(data_dir, mode):
         item["ai_adjusted_start"] = ai.get("adjusted_start")
         item["ai_adjusted_end"] = ai.get("adjusted_end")
         item["ai_merge_with_next"] = ai.get("merge_with_next")
+        item["merge_with_next"] = ai.get("merge_with_next")
         item["ai_reason"] = ai.get("reason")
 
     with open(path, "w", encoding="utf-8") as f:
