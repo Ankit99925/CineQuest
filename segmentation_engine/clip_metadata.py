@@ -42,6 +42,14 @@ def build_clip_metadata(data_dir, clips_dir, mode):
     for i, item in enumerate(candidates):
         start = item.get("start")
         end = item.get("end")
+        clip_filename = item.get("clip_filename")
+
+        if clip_filename:
+            clip_path = os.path.join(clips_dir, clip_filename)
+        else:
+            clip_prefix = "short" if mode == "shorts" else mode
+            clip_path = os.path.join(clips_dir, f"{clip_prefix}_{i}_{start}_{end}.mp4")
+
         subtitle_text = item.get("subtitle_text") or item.get("transcript_text") or ""
         whisper_text = get_transcript_text(transcript, start, end)
 
@@ -58,16 +66,30 @@ def build_clip_metadata(data_dir, clips_dir, mode):
         metadata.append({
             "mode": mode,
             "clip_index": i,
-            "clip_path": os.path.join(clips_dir, f"{mode}_{i}_{start}_{end}.mp4"),
+            "clip_path": clip_path,
             "start": start,
             "end": end,
             "duration": end - start if start is not None and end is not None else None,
+            "clip_id": item.get("id"),
             "reason": item.get("reason"),
             "text": item.get("text", ""),
             "audio_score": item.get("audio_score", item.get("audio_boost", 0)),
             "motion_score": item.get("motion_score", item.get("score", 0)),
             "ocr_boost": item.get("ocr_boost", 0),
             "final_score": item.get("final_score", 0),
+            "sources": item.get("sources", []),
+            "nearby_text": item.get("nearby_text", []),
+            "candidate_type": item.get("candidate_type"),
+            "sequence_count": item.get("sequence_count"),
+            "ai_editor_keep": item.get("ai_editor_keep"),
+            "ai_editor_score": item.get("ai_editor_score"),
+            "ai_editor_type": item.get("ai_editor_type"),
+            "ai_editor_reason": item.get("ai_editor_reason"),
+            "ai_editor_problem": item.get("ai_editor_problem"),
+            "ai_editor_caption": item.get("ai_editor_caption"),
+            "ai_editor_plan": item.get("ai_editor_plan"),
+            "ai_suggested_start": item.get("ai_suggested_start"),
+            "ai_suggested_end": item.get("ai_suggested_end"),
             "visual_context": item.get("visual_context", {}),
             "ai_score": None,
             "ai_reason": None,

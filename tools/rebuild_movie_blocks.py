@@ -13,7 +13,7 @@ from segmentation_engine.movie_scene_blocks_from_boundaries import (
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("run_dir", help="outputs/runs/<run_name> or outputs/runs/<run_name>/data")
-    parser.add_argument("--safe-padding-before", type=float, default=10)
+    parser.add_argument("--safe-padding-before", type=float, default=20)
     parser.add_argument("--safe-padding-after", type=float, default=20)
     parser.add_argument("--refined-padding-before", type=float, default=2)
     parser.add_argument("--refined-padding-after", type=float, default=3)

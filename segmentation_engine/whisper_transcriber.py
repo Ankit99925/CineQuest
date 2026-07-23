@@ -3,14 +3,19 @@ import os
 import whisper
 
 
-def transcribe_video(video_path, data_dir, model_name="base"):
+def transcribe_video(video_path, data_dir, model_name="base", language="en", task="transcribe"):
     output_path = os.path.join(data_dir, "transcript.json")
 
     print(f"Loading Whisper model: {model_name}")
     model = whisper.load_model(model_name)
 
-    print("Transcribing audio...")
-    result = model.transcribe(video_path)
+    print(f"Transcribing audio... language={language or 'auto'} task={task}")
+    options = {"task": task}
+
+    if language:
+        options["language"] = language
+
+    result = model.transcribe(video_path, **options)
 
     segments = []
 

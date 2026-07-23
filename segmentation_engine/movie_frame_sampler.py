@@ -59,6 +59,8 @@ def sample_movie_window_frames(video_path, data_dir, frames_per_window=3):
         end = float(win["end"])
         duration = max(0.1, end - start)
 
+        frames_per_window = max(1, int(frames_per_window or 1))
+
         # Avoid exact end frame because ffmpeg can fail if timestamp is too close to clip end.
         if frames_per_window <= 1:
             timestamps = [
@@ -71,13 +73,26 @@ def sample_movie_window_frames(video_path, data_dir, frames_per_window=3):
                 end - min(2.0, duration * 0.15),
             ]
             labels = ["middle", "end"]
-        else:
+        elif frames_per_window == 3:
             timestamps = [
                 start + min(2.0, duration * 0.15),
                 start + duration * 0.5,
                 end - min(2.0, duration * 0.15),
             ]
             labels = ["start", "middle", "end"]
+        else:
+            edge_margin = min(2.0, duration * 0.15)
+            first = start + edge_margin
+            last = end - edge_margin
+            step = (last - first) / (frames_per_window - 1)
+            timestamps = [
+                first + step * frame_index
+                for frame_index in range(frames_per_window)
+            ]
+            labels = [
+                f"frame_{frame_index:02d}"
+                for frame_index in range(frames_per_window)
+            ]
 
         window_dir = os.path.join(keyframes_root, f"window_{i:03d}")
         ensure_dir(window_dir)

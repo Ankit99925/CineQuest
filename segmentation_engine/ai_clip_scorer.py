@@ -33,6 +33,9 @@ def load_guide_context(data_dir):
 
 
 def build_prompt(item, guide_context):
+    if item.get("mode") == "shorts":
+        return build_shorts_prompt(item)
+
     start = item.get("start")
     end = item.get("end")
     visual_context = item.get("visual_context", {})
@@ -140,6 +143,61 @@ Return ONLY valid JSON:
   "score": 0,
   "category": "movie",
   "scene_type": "cutscene_dialogue",
+  "adjusted_start": {start},
+  "adjusted_end": {end},
+  "merge_with_next": false,
+  "reason": "short reason"
+}}
+"""
+
+
+def build_shorts_prompt(item):
+    start = item.get("start")
+    end = item.get("end")
+
+    return f"""
+You are an AI video editor judging gameplay clips for Shorts Mode.
+
+GOAL:
+Find clips that could become short-form videos after editing.
+This is NOT Movie Mode. The clip does not need to preserve full story continuity.
+
+Clip metadata:
+Start: {start}
+End: {end}
+Duration: {item.get("duration")}
+Reason: {item.get("reason")}
+Sources: {item.get("window_sources") or item.get("sources") or []}
+OCR/Text: {item.get("text") or "No OCR text"}
+Nearby text: {item.get("nearby_text") or []}
+Transcript: {item.get("transcript_text") or "No dialogue detected"}
+Audio score: {item.get("audio_score")}
+Motion score: {item.get("motion_score")}
+Rule score: {item.get("final_score")}
+
+KEEP RULES:
+- Keep high-energy combat, escapes, fails, wins, funny surprises, big reactions, dramatic dialogue, rare discoveries, boss moments, or clear payoff moments.
+- Keep clips with strong audio plus motion even if they are not cutscenes.
+- Keep clips with dialogue only if it has a hook, joke, conflict, reveal, or emotional payoff.
+- Extra padding is acceptable because another editing pass can trim it.
+
+REJECT RULES:
+- Reject menus, inventory, maps, loading-only screens, long walking, quiet setup, repeated filler, and clips with no clear hook.
+- Reject pure objective text unless something interesting is happening around it.
+- Reject if the candidate would require too much context to make sense as a short.
+
+SCORING:
+- 8-10: strong short candidate, likely worth editing.
+- 6-7: possible candidate, review manually.
+- 3-5: weak, probably skip.
+- 0-2: clear reject.
+
+Return ONLY valid JSON:
+{{
+  "keep": true,
+  "score": 0,
+  "category": "shorts",
+  "scene_type": "combat|funny|dramatic|dialogue|discovery|fail|other",
   "adjusted_start": {start},
   "adjusted_end": {end},
   "merge_with_next": false,

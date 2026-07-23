@@ -10,6 +10,10 @@ from segmentation_engine.mission_segment_builder import build_mission_segments
 from segmentation_engine.mission_clip_extractor import cut_mission_clips
 from segmentation_engine.shorts_detector import build_shorts_candidates
 from segmentation_engine.shorts_clip_extractor import cut_shorts_clips
+from segmentation_engine.shorts_ai_editor import (
+    DEFAULT_SHORTS_EDITOR_MODEL,
+    score_shorts_candidates_with_ai_editor,
+)
 from utils.run_utils import create_run_dir
 from utils.video_chunker import split_video_into_chunks
 from segmentation_engine.clip_metadata import build_clip_metadata
@@ -66,9 +70,11 @@ def main():
 
     parser.add_argument("--video", required=True, help="Path to input video")
     parser.add_argument("--guide", default=None, help="Path to guide JSON or TXT")
-    parser.add_argument("--movie-frames-per-window", type=int, default=3)
+    parser.add_argument("--movie-frames-per-window", type=int, default=None)
+    parser.add_argument("--movie-window-size", type=float, default=None)
+    parser.add_argument("--movie-window-step", type=float, default=None)
     parser.add_argument("--movie-label-items-max", type=int, default=300)
-    parser.add_argument("--movie-safe-padding-before", type=float, default=10)
+    parser.add_argument("--movie-safe-padding-before", type=float, default=None)
     parser.add_argument("--movie-safe-padding-after", type=float, default=20)
     parser.add_argument("--movie-refined-padding-before", type=float, default=2)
     parser.add_argument("--movie-refined-padding-after", type=float, default=3)
@@ -77,6 +83,35 @@ def main():
     parser.add_argument("--movie-fast-classifier", action="store_true")
     parser.add_argument("--force-vision", action="store_true")
     parser.add_argument("--skip-movie-next-steps", action="store_true")
+    parser.add_argument("--shorts-fast", action="store_true", help="Skip OCR/frame analysis; use motion + audio only.")
+    parser.add_argument("--shorts-max-clips", type=int, default=None)
+    parser.add_argument("--shorts-min-score", type=float, default=50)
+    parser.add_argument("--shorts-min-candidates", type=int, default=None)
+    parser.add_argument("--shorts-min-duration", type=float, default=12)
+    parser.add_argument("--shorts-max-duration", type=float, default=179)
+    parser.add_argument("--shorts-preferred-duration", type=float, default=60)
+    parser.add_argument("--shorts-before-buffer", type=float, default=6)
+    parser.add_argument("--shorts-after-buffer", type=float, default=8)
+    parser.add_argument("--shorts-min-gap", type=float, default=20)
+    parser.add_argument("--shorts-merge-gap", type=float, default=5)
+    parser.add_argument("--shorts-context-gap", type=float, default=35)
+    parser.add_argument("--no-shorts-sequences", action="store_true")
+    parser.add_argument("--shorts-transcribe", action="store_true", help="Run Whisper before scoring Shorts candidates.")
+    parser.add_argument("--shorts-whisper-model", default="base")
+    parser.add_argument("--shorts-whisper-language", default="en", help="Whisper language code for Shorts transcripts; use empty string for auto.")
+    parser.add_argument("--shorts-whisper-task", choices=["transcribe", "translate"], default="transcribe")
+    parser.add_argument("--shorts-ai-score", action="store_true", help="Use local Ollama to score Shorts candidates.")
+    parser.add_argument("--shorts-ai-editor", action="store_true", help="Use vision AI to judge shorts candidates before cutting.")
+    parser.add_argument("--shorts-ai-editor-model", default=DEFAULT_SHORTS_EDITOR_MODEL)
+    parser.add_argument("--shorts-ai-editor-frames", type=int, default=5)
+    parser.add_argument("--shorts-ai-image-width", type=int, default=768)
+    parser.add_argument("--shorts-ai-jpeg-quality", type=int, default=75)
+    parser.add_argument("--shorts-ai-timeout", type=int, default=180)
+    parser.add_argument("--shorts-ai-min-score", type=float, default=7)
+    parser.add_argument("--shorts-ai-keep-only", action="store_true")
+    parser.add_argument("--shorts-ai-apply-trim", action="store_true")
+    parser.add_argument("--shorts-ranker-model", default="models/shorts_clip_ranker.joblib")
+    parser.add_argument("--no-shorts-ranker", action="store_true")
     parser.add_argument("--split-only", action="store_true")
     parser.add_argument("--chunk-minutes", type=float, default=30)
     parser.add_argument("--chunk-output-dir", default="vod_chunks")
@@ -142,6 +177,7 @@ def main():
     frame_dir = os.path.join(data_dir, "ocr")
 
     fast_movie_classifier = args.mode == "movie" and args.movie_fast_classifier
+    fast_shorts = args.mode == "shorts" and args.shorts_fast
 
     if fast_movie_classifier:
         if not os.path.exists(args.movie_classifier_model):
@@ -153,6 +189,11 @@ def main():
         print(
             "Fast classifier Movie Mode: skipping OCR extraction, motion scan, "
             "audio, Whisper, subtitle OCR, VLM, text AI, and boundary LLM."
+        )
+    elif fast_shorts:
+        print(
+            "Fast Shorts Mode: skipping OCR extraction and timeline text. "
+            "Using motion + audio evidence only."
         )
     else:
         print("Step 0: Extracting frames...")
@@ -189,30 +230,80 @@ def main():
         
 
     elif args.mode == "shorts":
-        print("Detecting motion...")
-        motion = detect_motion(video_path, interval=1)
-        motion_groups = group_motion_events(motion)
-        save_motion_groups(motion_groups, data_dir)
+        shorts_max_duration = min(args.shorts_max_duration, 179)
+
+        if args.shorts_max_duration > 179:
+            print("Shorts max duration capped at 179s.")
+
+        if fast_shorts:
+            print("Detecting motion...")
+            motion = detect_motion(video_path, interval=1)
+            motion_groups = group_motion_events(motion)
+            save_motion_groups(motion_groups, data_dir)
 
         print("Detecting audio...")
-        # audio detector already saves internally 
         peaks = detect_audio_peaks(video_path)
         audio_groups = group_audio_events(peaks)
         save_audio_groups(audio_groups, data_dir)
 
-        print("Processing OCR...")
-        data = process_frames(frame_dir)
-        events = group_events(data)
-        save_events(events, data_dir)
+        if args.shorts_transcribe:
+            print("Transcribing with Whisper for Shorts Mode...")
+            transcribe_video(
+                video_path,
+                data_dir,
+                model_name=args.shorts_whisper_model,
+                language=args.shorts_whisper_language or None,
+                task=args.shorts_whisper_task,
+            )
 
         print("Building shorts candidates...")
-        build_shorts_candidates(data_dir)
+        shorts_min_candidates = args.shorts_min_candidates
+
+        if shorts_min_candidates is None:
+            shorts_min_candidates = 8 if args.shorts_ai_editor else 0
+
+        build_shorts_candidates(
+            data_dir,
+            min_duration=args.shorts_min_duration,
+            max_duration=shorts_max_duration,
+            preferred_duration=args.shorts_preferred_duration,
+            before_buffer=args.shorts_before_buffer,
+            after_buffer=args.shorts_after_buffer,
+            max_candidates=args.shorts_max_clips,
+            min_score=args.shorts_min_score,
+            min_candidates=shorts_min_candidates,
+            min_gap=args.shorts_min_gap,
+            merge_gap=args.shorts_merge_gap,
+            context_gap=args.shorts_context_gap,
+            include_sequences=not args.no_shorts_sequences,
+            ranker_model_path=None if args.no_shorts_ranker else args.shorts_ranker_model,
+        )
+
+        if args.shorts_ai_editor:
+            print("Scoring shorts candidates with vision AI editor...")
+            score_shorts_candidates_with_ai_editor(
+                video_path=video_path,
+                data_dir=data_dir,
+                model=args.shorts_ai_editor_model,
+                frames_per_clip=args.shorts_ai_editor_frames,
+                image_width=args.shorts_ai_image_width,
+                jpeg_quality=args.shorts_ai_jpeg_quality,
+                timeout=args.shorts_ai_timeout,
+                keep_only=args.shorts_ai_keep_only,
+                min_score=args.shorts_ai_min_score,
+                apply_trim=args.shorts_ai_apply_trim,
+            )
 
         print("Cutting shorts clips...")
         cut_shorts_clips(video_path, shorts_dir, data_dir)
 
         build_clip_metadata(data_dir, shorts_dir, "shorts")
-        score_metadata(data_dir, "shorts")
+
+        if args.shorts_ai_score:
+            print("Scoring shorts with AI...")
+            score_metadata(data_dir, "shorts")
+        else:
+            print("Skipping Shorts AI scoring. Add --shorts-ai-score if you want local LLM ranking.")
 
     elif args.mode == "movie":
         if guide_path is None:
@@ -236,17 +327,46 @@ def main():
             )
 
 
+        classifier_model_exists = os.path.exists(args.movie_classifier_model)
+        planned_classifier = (
+            fast_movie_classifier or
+            args.movie_vision_source == "classifier"
+            or (args.movie_vision_source == "auto" and classifier_model_exists)
+        )
+        movie_window_size = args.movie_window_size
+        movie_window_step = args.movie_window_step
+        movie_frames_per_window = args.movie_frames_per_window
+
+        if movie_window_size is None:
+            movie_window_size = 30 if planned_classifier else 45
+
+        if movie_window_step is None:
+            movie_window_step = 15 if planned_classifier else 30
+
+        if movie_frames_per_window is None:
+            movie_frames_per_window = 5 if planned_classifier else 3
+
+        movie_safe_padding_before = args.movie_safe_padding_before
+
+        if movie_safe_padding_before is None:
+            movie_safe_padding_before = 20
+
         print("Building guide-aware movie windows...")
-        build_movie_windows(data_dir, guide_path, video_path=video_path)
+        build_movie_windows(
+            data_dir,
+            guide_path,
+            video_path=video_path,
+            window_size=movie_window_size,
+            step=movie_window_step,
+        )
 
         print("Sampling movie window frames...")
         sample_movie_window_frames(
             video_path,
             data_dir,
-            frames_per_window=args.movie_frames_per_window,
+            frames_per_window=movie_frames_per_window,
         )
 
-        classifier_model_exists = os.path.exists(args.movie_classifier_model)
         use_classifier = (
             fast_movie_classifier or
             args.movie_vision_source == "classifier"
@@ -299,7 +419,7 @@ def main():
         build_movie_scene_blocks_from_boundaries(
             data_dir,
             min_confidence=0.45,
-            safe_padding_before=args.movie_safe_padding_before,
+            safe_padding_before=movie_safe_padding_before,
             safe_padding_after=args.movie_safe_padding_after,
             refined_padding_before=args.movie_refined_padding_before,
             refined_padding_after=args.movie_refined_padding_after,

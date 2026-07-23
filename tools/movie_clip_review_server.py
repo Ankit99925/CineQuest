@@ -22,6 +22,15 @@ REVIEW_LABELS = [
     "unclear",
 ]
 
+REVIEW_TAGS = [
+    "story_continuation",
+    "subtitle_only_dialogue",
+    "contains_gameplay",
+    "needs_previous_clip",
+    "needs_next_clip",
+    "manual_stitch_candidate",
+]
+
 
 def load_json(path, default=None):
     path = Path(path)
@@ -87,21 +96,34 @@ def collect_clip_items(run_dir, block_type="safe"):
         blocks_path = data_dir / "movie_scene_blocks_safe.json"
         clip_dir = run_dir / "clips" / "movie_safe"
 
+        if not blocks_path.exists():
+            blocks_path = data_dir / "movie_scene_blocks.json"
+
     blocks = load_json(blocks_path, [])
     clip_files = sorted(clip_dir.glob("*.mp4"))
+    clips_by_exact = {}
     clips_by_index = {}
 
     for clip_file in clip_files:
         parsed = parse_clip_filename(clip_file)
 
         if parsed:
-            clips_by_index[parsed["clip_index"]] = clip_file
+            clip_index = parsed["clip_index"]
+            clip_start = int(parsed["clip_start"])
+            clip_end = int(parsed["clip_end"])
+            clips_by_exact[(clip_index, clip_start, clip_end)] = clip_file
+            clips_by_index[clip_index] = clip_file
 
     items = []
 
     for index, block in enumerate(blocks):
         scene_id = block.get("scene_id") or f"movie_scene_{index:03d}"
-        clip_file = clips_by_index.get(index)
+        expected_start = int(safe_float(block.get("safe_start", 0)))
+        expected_end = int(safe_float(block.get("safe_end", expected_start)))
+        clip_file = clips_by_exact.get((index, expected_start, expected_end))
+
+        if clip_file is None:
+            clip_file = clips_by_index.get(index)
 
         if clip_file is None and index < len(clip_files):
             clip_file = clip_files[index]
@@ -141,8 +163,20 @@ def summarize_reviews(reviews):
     return dict(counts)
 
 
+def summarize_review_tags(reviews):
+    counts = Counter()
+
+    for review in reviews.values():
+        for tag in review.get("tags", []):
+            if tag in REVIEW_TAGS:
+                counts[tag] += 1
+
+    return dict(counts)
+
+
 def html_page():
     labels_json = json.dumps(REVIEW_LABELS)
+    tags_json = json.dumps(REVIEW_TAGS)
 
     return f"""<!doctype html>
 <html>
@@ -194,6 +228,36 @@ def html_page():
       max-height: 100%;
       background: #000;
     }}
+    .video-shell {{
+      width: 100%;
+      max-height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }}
+    .video-shell video {{
+      min-height: 0;
+    }}
+    .transport {{
+      display: grid;
+      grid-template-columns: auto minmax(160px, 1fr) auto auto auto;
+      align-items: center;
+      gap: 8px;
+      color: #ddd;
+    }}
+    .transport button {{
+      padding: 6px 8px;
+    }}
+    #seek {{
+      width: 100%;
+      accent-color: #14b8a6;
+    }}
+    .timecode {{
+      min-width: 94px;
+      color: #cbd5e1;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }}
     aside {{
       border-left: 1px solid #333;
       padding: 14px;
@@ -205,6 +269,16 @@ def html_page():
       grid-template-columns: 1fr;
       gap: 8px;
       margin: 12px 0;
+    }}
+    .tag-grid {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0 12px;
+    }}
+    .tag-grid button {{
+      padding: 6px 8px;
+      font-size: 12px;
     }}
     textarea {{
       width: 100%;
@@ -240,11 +314,22 @@ def html_page():
   </header>
   <main>
     <div class="viewer">
-      <video id="clip" controls autoplay muted></video>
+      <div class="video-shell">
+        <video id="clip" controls autoplay muted></video>
+        <div class="transport">
+          <span id="timecode" class="timecode">0:00 / 0:00</span>
+          <input id="seek" type="range" min="0" max="0" step="0.1" value="0" disabled>
+          <button onclick="jump(-5)">-5s</button>
+          <button onclick="togglePlayback()">Play/Pause</button>
+          <button onclick="jump(5)">+5s</button>
+        </div>
+      </div>
     </div>
     <aside>
       <div class="meta" id="meta"></div>
       <div class="label-grid" id="labels"></div>
+      <div class="small">Optional tags</div>
+      <div class="tag-grid" id="tags"></div>
       <textarea id="notes" placeholder="optional notes, e.g. end +4s, too much gameplay 0:20-0:50"></textarea>
       <p class="meta">
 Keys:
@@ -260,6 +345,8 @@ Keys:
 0 broken file
 U next unreviewed
 ArrowLeft/ArrowRight navigate
+J/L jump 5s
+Space play/pause
       </p>
       <p class="small">
 Use good only when you would accept the clip as a movie scene.
@@ -269,9 +356,75 @@ Use good_extra_start/end when it is usable but needs small manual shaving.
   </main>
 <script>
 const labelNames = {labels_json};
+const tagNames = {tags_json};
 let items = [];
 let reviews = {{}};
 let index = 0;
+let isDraggingSeek = false;
+
+function formatClock(seconds) {{
+  if (!Number.isFinite(seconds) || seconds < 0) return '0:00';
+
+  const total = Math.floor(seconds);
+  const minutes = Math.floor(total / 60);
+  const secs = String(total % 60).padStart(2, '0');
+  return `${{minutes}}:${{secs}}`;
+}}
+
+function resetVideoProgress() {{
+  const seek = document.getElementById('seek');
+  const timecode = document.getElementById('timecode');
+  seek.value = 0;
+  seek.max = 0;
+  seek.disabled = true;
+  timecode.textContent = '0:00 / 0:00';
+}}
+
+function updateVideoProgress() {{
+  const video = document.getElementById('clip');
+  const seek = document.getElementById('seek');
+  const timecode = document.getElementById('timecode');
+  const duration = Number.isFinite(video.duration) ? video.duration : 0;
+  const current = Number.isFinite(video.currentTime) ? video.currentTime : 0;
+
+  seek.disabled = duration <= 0;
+  seek.max = duration > 0 ? String(duration) : '0';
+
+  if (!isDraggingSeek) {{
+    seek.value = String(Math.min(current, duration || current));
+  }}
+
+  timecode.textContent = `${{formatClock(current)}} / ${{formatClock(duration)}}`;
+}}
+
+function seekToSlider() {{
+  const video = document.getElementById('clip');
+  const seek = document.getElementById('seek');
+
+  if (!Number.isFinite(video.duration) || video.duration <= 0) return;
+
+  video.currentTime = Math.max(0, Math.min(Number(seek.value), video.duration));
+  updateVideoProgress();
+}}
+
+function jump(seconds) {{
+  const video = document.getElementById('clip');
+
+  if (!Number.isFinite(video.duration) || video.duration <= 0) return;
+
+  video.currentTime = Math.max(0, Math.min(video.currentTime + seconds, video.duration));
+  updateVideoProgress();
+}}
+
+function togglePlayback() {{
+  const video = document.getElementById('clip');
+
+  if (video.paused) {{
+    video.play().catch(() => {{}});
+  }} else {{
+    video.pause();
+  }}
+}}
 
 async function loadState() {{
   const res = await fetch('/api/state');
@@ -279,6 +432,7 @@ async function loadState() {{
   items = state.items || [];
   reviews = state.reviews || {{}};
   renderLabelButtons();
+  renderTagButtons();
   showItem(0);
 }}
 
@@ -292,6 +446,31 @@ function renderLabelButtons() {{
     btn.onclick = () => setLabel(name);
     root.appendChild(btn);
   }});
+}}
+
+function renderTagButtons() {{
+  const root = document.getElementById('tags');
+  root.innerHTML = '';
+  tagNames.forEach((name) => {{
+    const btn = document.createElement('button');
+    btn.id = 'tag-' + name;
+    btn.textContent = name;
+    btn.onclick = () => toggleTag(name);
+    root.appendChild(btn);
+  }});
+}}
+
+function selectedTags() {{
+  return tagNames.filter(name => {{
+    const btn = document.getElementById('tag-' + name);
+    return btn && btn.classList.contains('active');
+  }});
+}}
+
+function toggleTag(name) {{
+  const btn = document.getElementById('tag-' + name);
+  if (!btn) return;
+  btn.classList.toggle('active');
 }}
 
 function shortcutFor(i) {{
@@ -308,6 +487,7 @@ function showItem(i) {{
   if (!items.length) {{
     document.getElementById('meta').textContent = 'No movie clips found. Cut movie_safe or movie_refined clips first.';
     document.getElementById('clip').removeAttribute('src');
+    resetVideoProgress();
     return;
   }}
 
@@ -315,6 +495,7 @@ function showItem(i) {{
   const item = items[index];
   const review = reviews[item.item_id] || {{}};
   const video = document.getElementById('clip');
+  resetVideoProgress();
 
   if (item.clip_exists) {{
     video.src = '/clip?id=' + encodeURIComponent(item.item_id);
@@ -347,12 +528,18 @@ function showItem(i) {{
     const btn = document.getElementById('label-' + name);
     btn.classList.toggle('active', review.label === name);
   }});
+
+  const reviewTags = new Set(review.tags || []);
+  tagNames.forEach(name => {{
+    const btn = document.getElementById('tag-' + name);
+    btn.classList.toggle('active', reviewTags.has(name));
+  }});
 }}
 
 async function setLabel(label) {{
   const item = items[index];
   const notes = document.getElementById('notes').value;
-  const payload = {{ item_id: item.item_id, label, notes }};
+  const payload = {{ item_id: item.item_id, label, notes, tags: selectedTags() }};
   const res = await fetch('/api/review', {{
     method: 'POST',
     headers: {{ 'Content-Type': 'application/json' }},
@@ -374,10 +561,16 @@ function nextUnreviewed() {{
 }}
 
 document.addEventListener('keydown', (event) => {{
-  if (event.target.tagName === 'TEXTAREA') return;
+  if (event.target.tagName === 'TEXTAREA' || event.target.tagName === 'INPUT') return;
   if (event.key === 'ArrowLeft') prevItem();
   if (event.key === 'ArrowRight') nextItem();
   if (event.key.toLowerCase() === 'u') nextUnreviewed();
+  if (event.key.toLowerCase() === 'j') jump(-5);
+  if (event.key.toLowerCase() === 'l') jump(5);
+  if (event.key === ' ') {{
+    event.preventDefault();
+    togglePlayback();
+  }}
 
   if (event.key === '0') {{
     setLabel(labelNames[9]);
@@ -386,6 +579,23 @@ document.addEventListener('keydown', (event) => {{
 
   const n = Number(event.key);
   if (n >= 1 && n <= 9) setLabel(labelNames[n - 1]);
+}});
+
+const clipVideo = document.getElementById('clip');
+const seekSlider = document.getElementById('seek');
+clipVideo.addEventListener('loadedmetadata', updateVideoProgress);
+clipVideo.addEventListener('durationchange', updateVideoProgress);
+clipVideo.addEventListener('timeupdate', updateVideoProgress);
+clipVideo.addEventListener('seeked', updateVideoProgress);
+clipVideo.addEventListener('ended', updateVideoProgress);
+seekSlider.addEventListener('input', () => {{
+  isDraggingSeek = true;
+  document.getElementById('timecode').textContent =
+    `${{formatClock(Number(seekSlider.value))}} / ${{formatClock(Number(seekSlider.max))}}`;
+}});
+seekSlider.addEventListener('change', () => {{
+  seekToSlider();
+  isDraggingSeek = false;
 }});
 
 loadState();
@@ -419,6 +629,84 @@ class ClipReviewServer(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(payload)
 
+    def send_clip_file(self, clip_path):
+        content_type = mimetypes.guess_type(str(clip_path))[0] or "video/mp4"
+        file_size = clip_path.stat().st_size
+        range_header = self.headers.get("Range")
+
+        if file_size <= 0:
+            self.send_error(404, f"Empty clip: {clip_path}")
+            return
+
+        start = 0
+        end = file_size - 1
+        status = 200
+
+        if range_header:
+            match = re.match(r"bytes=(\d*)-(\d*)$", range_header.strip())
+
+            if not match:
+                self.send_response(416)
+                self.send_header("Content-Range", f"bytes */{file_size}")
+                self.send_header("Accept-Ranges", "bytes")
+                self.end_headers()
+                return
+
+            raw_start, raw_end = match.groups()
+
+            if raw_start == "" and raw_end == "":
+                self.send_response(416)
+                self.send_header("Content-Range", f"bytes */{file_size}")
+                self.send_header("Accept-Ranges", "bytes")
+                self.end_headers()
+                return
+
+            if raw_start == "":
+                suffix_length = min(int(raw_end), file_size)
+                start = file_size - suffix_length
+            else:
+                start = int(raw_start)
+
+            if raw_end and raw_start:
+                end = min(int(raw_end), file_size - 1)
+
+            if start >= file_size or start > end:
+                self.send_response(416)
+                self.send_header("Content-Range", f"bytes */{file_size}")
+                self.send_header("Accept-Ranges", "bytes")
+                self.end_headers()
+                return
+
+            status = 206
+
+        content_length = end - start + 1
+        self.send_response(status)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Accept-Ranges", "bytes")
+        self.send_header("Content-Length", str(content_length))
+
+        if status == 206:
+            self.send_header("Content-Range", f"bytes {start}-{end}/{file_size}")
+
+        self.end_headers()
+
+        with clip_path.open("rb") as f:
+            f.seek(start)
+            remaining = content_length
+
+            while remaining > 0:
+                chunk = f.read(min(1024 * 1024, remaining))
+
+                if not chunk:
+                    break
+
+                try:
+                    self.wfile.write(chunk)
+                except (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
+                    break
+
+                remaining -= len(chunk)
+
     def do_GET(self):
         parsed = urlparse(self.path)
 
@@ -432,6 +720,7 @@ class ClipReviewServer(BaseHTTPRequestHandler):
                 "items": self.items,
                 "reviews": reviews,
                 "summary": summarize_reviews(reviews),
+                "tag_summary": summarize_review_tags(reviews),
             })
             return
 
@@ -453,13 +742,7 @@ class ClipReviewServer(BaseHTTPRequestHandler):
                 self.send_error(404, f"Missing clip: {clip_path}")
                 return
 
-            content_type = mimetypes.guess_type(str(clip_path))[0] or "video/mp4"
-            payload = clip_path.read_bytes()
-            self.send_response(200)
-            self.send_header("Content-Type", content_type)
-            self.send_header("Content-Length", str(len(payload)))
-            self.end_headers()
-            self.wfile.write(payload)
+            self.send_clip_file(clip_path)
             return
 
         self.send_error(404, "Not found")
@@ -492,11 +775,16 @@ class ClipReviewServer(BaseHTTPRequestHandler):
             return
 
         item = self.item_by_id[item_id]
+        tags = [
+            tag for tag in data.get("tags", [])
+            if tag in REVIEW_TAGS
+        ]
         reviews = load_json(self.review_path, {})
         reviews[item_id] = {
             "item_id": item_id,
             "label": label,
             "notes": data.get("notes", ""),
+            "tags": tags,
             "block_type": item.get("block_type"),
             "scene_id": item.get("scene_id"),
             "clip_path": item.get("clip_path"),
@@ -513,6 +801,7 @@ class ClipReviewServer(BaseHTTPRequestHandler):
             "review_count": len(reviews),
             "total_items": len(self.items),
             "counts": summarize_reviews(reviews),
+            "tag_counts": summarize_review_tags(reviews),
         })
         self.send_json(reviews)
 

@@ -31,6 +31,54 @@ BRIDGE_VISUAL_TYPES = {
     "black_fade_loading",
 }
 
+MENU_TEXT_HINTS = {
+    "inventory",
+    "menu screen",
+    "map screen",
+    "select all",
+    "unselect all",
+    "confirm delivery",
+    "transfer all items",
+    "item list",
+    "grid of",
+}
+
+GAMEPLAY_TEXT_HINTS = {
+    "gameplay footage",
+    "player's health",
+    "health and stamina",
+    "stamina bars",
+    "first-person perspective",
+    "player-controlled",
+    "the player is exploring",
+    "the player is in",
+    "the player's character",
+    "walking through",
+    "looking down",
+    "combat",
+}
+
+OBJECT_INTERACTION_TEXT_HINTS = {
+    "dialogue prompt",
+    "interaction prompt",
+    "prompt appears",
+    "instructing the player",
+    "build a pyramid",
+    "add cracked skulls",
+    "add bones",
+    "pick up",
+    "find a way out",
+    "quest objective",
+}
+
+BLACK_TEXT_HINTS = {
+    "screen is black",
+    "mostly black",
+    "loading",
+    "fade",
+    "transition",
+}
+
 
 def load_json(path, default=None):
     if not os.path.exists(path):
@@ -92,6 +140,106 @@ def get_visual_type(item):
     )
 
 
+def text_contains_any(text, hints):
+    text = (text or "").lower()
+    return any(hint in text for hint in hints)
+
+
+def repair_vlm_frame_flags(frame):
+    """
+    Small local VLMs often describe a gameplay/menu frame correctly in text but
+    set the boolean flags as cutscene. Trust obvious description keywords over
+    contradictory flags so portable Movie Mode does not collapse whole VODs.
+    """
+    description = frame.get("description", "")
+    scene_type = frame.get("scene_type", "")
+    camera_context = frame.get("camera_context", "")
+    text = " ".join([description, scene_type, camera_context]).lower()
+
+    if text_contains_any(text, BLACK_TEXT_HINTS):
+        frame["is_black_or_fade"] = True
+        frame["is_cutscene_like"] = False
+        frame["is_gameplay"] = False
+        frame["is_menu"] = False
+        frame["scene_type"] = "black_fade_loading"
+        frame["vlm_repaired_from_description"] = True
+        return frame
+
+    if text_contains_any(text, MENU_TEXT_HINTS):
+        frame["is_menu"] = True
+        frame["is_cutscene_like"] = False
+        frame["is_gameplay"] = False
+        frame["scene_type"] = "menu_inventory_map"
+        frame["vlm_repaired_from_description"] = True
+        return frame
+
+    if text_contains_any(text, GAMEPLAY_TEXT_HINTS):
+        frame["is_gameplay"] = True
+        frame["is_cutscene_like"] = False
+        frame["is_menu"] = False
+        frame["scene_type"] = "gameplay_or_exploration"
+        frame["vlm_repaired_from_description"] = True
+        return frame
+
+    if text_contains_any(text, OBJECT_INTERACTION_TEXT_HINTS):
+        frame["has_object_interaction"] = True
+        frame["is_cutscene_like"] = False
+        frame["scene_type"] = "object_interaction"
+        frame["vlm_repaired_from_description"] = True
+
+    return frame
+
+
+def repair_vlm_visual_context(visual):
+    if not visual or visual.get("source") == "movie_frame_classifier":
+        return visual
+
+    frames = visual.get("frames") or []
+
+    if not frames:
+        return visual
+
+    repaired_frames = [repair_vlm_frame_flags(dict(frame)) for frame in frames]
+    cutscene_votes = sum(1 for frame in repaired_frames if safe_bool(frame.get("is_cutscene_like")))
+    gameplay_votes = sum(1 for frame in repaired_frames if safe_bool(frame.get("is_gameplay")))
+    menu_votes = sum(1 for frame in repaired_frames if safe_bool(frame.get("is_menu")))
+    black_votes = sum(1 for frame in repaired_frames if safe_bool(frame.get("is_black_or_fade")))
+    object_votes = sum(1 for frame in repaired_frames if safe_bool(frame.get("has_object_interaction")))
+
+    if menu_votes >= 1:
+        window_type = "menu_inventory_map"
+    elif gameplay_votes >= 1 and cutscene_votes == 0:
+        window_type = "gameplay_or_exploration"
+    elif gameplay_votes >= 2:
+        window_type = "gameplay_or_exploration"
+    elif black_votes >= 1 and cutscene_votes == 0:
+        window_type = "black_fade_loading"
+    elif object_votes >= 1 and cutscene_votes == 0:
+        window_type = "object_interaction"
+    elif cutscene_votes >= 1:
+        window_type = "cutscene_dialogue"
+    else:
+        window_type = "unclear"
+
+    repaired = dict(visual)
+    repaired["frames"] = repaired_frames
+    repaired["window_visual_type"] = window_type
+    repaired["cutscene_votes"] = cutscene_votes
+    repaired["gameplay_votes"] = gameplay_votes
+    repaired["menu_votes"] = menu_votes
+    repaired["black_fade_votes"] = black_votes
+    repaired["object_interaction_votes"] = object_votes
+    repaired["scene_types"] = [
+        frame.get("scene_type", "unclear")
+        for frame in repaired_frames
+    ]
+
+    if any(frame.get("vlm_repaired_from_description") for frame in repaired_frames):
+        repaired["vlm_description_repaired"] = True
+
+    return repaired
+
+
 def has_text_evidence(item):
     text = " ".join([
         item.get("subtitle_text") or "",
@@ -136,8 +284,14 @@ def classify_window(item):
     ai_score = get_ai_score(item)
     classifier_source = visual.get("source") == "movie_frame_classifier"
     classifier_confidence = safe_float(visual.get("classifier_avg_confidence", 0))
+    classifier_cutscene_majority = (
+        classifier_source
+        and cutscene_votes >= 2
+        and cutscene_votes > gameplay_votes
+        and menu_votes == 0
+    )
 
-    if visual_type in BRIDGE_VISUAL_TYPES or black_votes > 0:
+    if (visual_type in BRIDGE_VISUAL_TYPES or black_votes > 0) and not classifier_cutscene_majority:
         return "bridge"
 
     if visual_type in BREAK_VISUAL_TYPES:
@@ -153,6 +307,11 @@ def classify_window(item):
 
     if gameplay_votes >= 1 and cutscene_votes == 0:
         return "break"
+
+    if classifier_cutscene_majority:
+        if classifier_confidence >= 0.55:
+            return "positive"
+        return "weak_positive"
 
     if classifier_source and cutscene_votes >= 1 and gameplay_votes == 0:
         if classifier_confidence >= 0.55:
@@ -208,6 +367,10 @@ def load_evidence_windows(data_dir):
                 "transcript_text",
                 item.get("transcript_text", "")
             )
+
+    for item in items:
+        if item.get("visual_context"):
+            item["visual_context"] = repair_vlm_visual_context(item.get("visual_context"))
 
     return sorted(items, key=lambda x: safe_float(x.get("start", 0)))
 
@@ -291,6 +454,29 @@ def finalize_run(runs, current, min_run_duration):
     runs.append(current)
 
 
+def is_hard_break_window(entry):
+    if entry.get("classification") != "break":
+        return False
+
+    item = entry["item"]
+    visual = get_visual_context(item)
+    visual_type = get_visual_type(item)
+    cutscene_votes = int(safe_float(visual.get("cutscene_votes", 0)))
+    gameplay_votes = int(safe_float(visual.get("gameplay_votes", 0)))
+    menu_votes = int(safe_float(visual.get("menu_votes", 0)))
+
+    if menu_votes > 0:
+        return True
+
+    if gameplay_votes >= 2:
+        return True
+
+    if visual_type in {"menu_inventory_map", "gameplay", "gameplay_or_exploration", "combat", "exploration"}:
+        return cutscene_votes < 2
+
+    return False
+
+
 def smooth_classifier_classifications(classified_windows):
     smoothed = []
 
@@ -304,6 +490,10 @@ def smooth_classifier_classifications(classified_windows):
             continue
 
         if classification not in {"break", "ignore"}:
+            smoothed.append(entry)
+            continue
+
+        if is_hard_break_window(entry):
             smoothed.append(entry)
             continue
 
@@ -343,6 +533,7 @@ def build_evidence_runs(
     """
     runs = []
     current = None
+    ended_on_hard_break = False
     classified_windows = [
         {
             "item": item,
@@ -366,8 +557,10 @@ def build_evidence_runs(
         if classification in {"positive", "weak_positive"}:
             if current is None:
                 current = make_run(item, classification)
+                current["started_after_hard_break"] = ended_on_hard_break
             else:
                 append_window_evidence(current, item, classification)
+            ended_on_hard_break = False
             continue
 
         if classification == "bridge":
@@ -378,8 +571,10 @@ def build_evidence_runs(
         if classification == "break":
             if current is not None:
                 current["estimated_end"] = min(current["estimated_end"], start)
+                current["ended_by_hard_break"] = is_hard_break_window(entry)
                 finalize_run(runs, current, min_run_duration)
                 current = None
+            ended_on_hard_break = is_hard_break_window(entry)
             continue
 
     finalize_run(runs, current, min_run_duration)
@@ -435,6 +630,8 @@ def merge_nearby_classifier_runs(runs, max_gap=45.0):
             and run_has_classifier_evidence(run)
             and run_has_positive_evidence(current)
             and run_has_positive_evidence(run)
+            and not current.get("ended_by_hard_break")
+            and not run.get("started_after_hard_break")
         ):
             current["estimated_end"] = max(current["estimated_end"], run["estimated_end"])
             current["source"] = "classifier_merged_nearby_cutscene_runs"
@@ -553,7 +750,7 @@ def split_long_runs(
 def make_safe_block(
     run,
     index,
-    padding_before=10,
+    padding_before=20,
     padding_after=12,
     video_duration=None,
 ):
@@ -1176,7 +1373,7 @@ def build_movie_scene_blocks_from_boundaries(
     data_dir,
     min_confidence=0.45,
     technical_overlap_tolerance=0.75,
-    safe_padding_before=10,
+    safe_padding_before=20,
     safe_padding_after=20,
     refined_padding_before=2,
     refined_padding_after=3,

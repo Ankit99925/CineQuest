@@ -2,6 +2,7 @@
 *.mkv
 outputs/
 data/
+datasets/
 venv/
 __pycache__/
 *.pyc
